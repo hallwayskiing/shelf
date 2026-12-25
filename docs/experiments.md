@@ -1,6 +1,6 @@
 # Experiments
 
-Everything except the A/A experiments was run with real models on 2026-12-24 and cost $11.11 in total. Buyers, diagnosis, rewriting and verification used `gemini-3.8-flash`. The gap finder, the second step of the fact check and the predictions used `gemini-decision-2`. The original reports are in [results/](../results/).
+Everything except the A/A experiments was run with real models on 2026-12-24 and cost $11.40 in total. Buyers, diagnosis, rewriting and verification used `gemini-3.8-flash`, except for the [second buyer model](#a-second-buyer-model), `deepseek-flash`. The gap finder, the second step of the fact check and the predictions used `gemini-decision-2`. The original reports are in [results/](../results/).
 
 Differences are in percentage points, with 95% intervals in brackets. All pass marks were set before the paid run in question. Analyses made after seeing the results are marked as such.
 
@@ -11,7 +11,7 @@ Differences are in percentage points, with 95% intervals in brackets. All pass m
 | [Checking the handmade scenes](#checking-the-handmade-scenes) | Passed. Repaired pages are chosen clearly more often |
 | [The loop on handmade scenes](#the-loop-on-handmade-scenes) | All six rules passed, three of them narrowly |
 | [The loop on real products](#the-loop-on-real-products) | The choice rate rose significantly. Three of five rules passed |
-| [A second buyer model](#a-second-buyer-model) | Not run yet |
+| [A second buyer model](#a-second-buyer-model) | Both rules passed, but the lift of the agents' pages rests on 5 products |
 | [Fact check](#fact-check) | Passed |
 | [A/A experiments](#aa-experiments) | Passed. The first batch did not, more were added, and all count |
 | [What did not work out](#what-did-not-work-out) | No workable way was found to set questions for the diagnosis |
@@ -129,7 +129,7 @@ The run cost another $1.71. All 175 products finished, and it was run once. The 
 - The 31 pages left alone were mostly put down to price or reputation. Even with the original page only 3 of them would have been bought.
 - In 12 products the title shows that a word was deleted, which may give the gap away. Without them the lift is still +4.3 [+1.1, +7.5].
 
-Limits: the gaps were made by a program, and the original pages had the information all along. There is only one buyer model, and every version was run once. Unsupported statements were counted by the same verification agent, without a manual check.
+Limits: the gaps were made by a program, and the original pages had the information all along. Every version was run once. The buyers here are the same model as the agents; the next section replaces them. Unsupported statements were counted by the same verification agent, without a manual check.
 
 ## A second buyer model
 
@@ -147,7 +147,17 @@ The rules below were written down before the paid run. Nothing is diagnosed or r
 - The lift depends on 26 pages. If it is somewhat smaller than with the first buyer, the experiment may not be able to show it.
 - Only the buyer is replaced. Whether the agents that repair the pages would work as well with another model is not tested.
 
-Results: not run yet.
+All 525 comparisons finished, for $0.29.
+
+| Comparison | Products (independent clusters) | Choice rate | Difference | Won / lost | Rule | |
+|---|---|---|---|---|---|---|
+| Original page, against the page with the gap | 175 (158) | 22.9% → 29.7% | +6.9 [+2.4, +11.3] | 14 / 2 | interval above 0 | pass |
+| Page of the agents, against the page with the gap | 175 (158) | 22.9% → 25.7% | +2.9 [+0.4, +5.4] | 5 / 0 | interval above 0 | pass |
+
+- **The evidence for the second rule is thin.** The lift comes from 5 products, all among the 26 rewritten pages. The interval is an approximation that is less reliable with so few changes. An exact sign test, added after seeing the result, gives p = 0.062 for this buyer and p = 0.008 for the first one (8 won, 0 lost).
+- The agents reach 41.7% of the lift of the original pages, compared with 47.1% for the first buyer. There was no rule for this.
+- Of the 26 rewritten pages, 4 won over both buyers, 4 only the first and 1 only the second. No page lost a customer with either buyer. This split was made after the fact.
+- The experiment was not repeated to get a clearer result, because the rule was to run it once.
 
 ## Fact check
 

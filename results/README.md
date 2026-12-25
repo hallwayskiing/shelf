@@ -6,6 +6,7 @@ Everything here except the A/A experiments was run with real models on 2026-12-2
 | --- | --- |
 | [pilot.md](pilot.md) | `npm run pilot -- --scenarios 175 --models gemini` |
 | [recovery.md](recovery.md) | `npm run recover -- --models gemini` |
+| [second-buyer.md](second-buyer.md) | `npm run second-buyer -- --models deepseek` |
 | [repairs.md](repairs.md) | `npm run repairs -- --models gemini` |
 | [loop.md](loop.md) | `npm run loop -- --models gemini` |
 | [headroom.md](headroom.md) | `npm run headroom -- --models gemini` |

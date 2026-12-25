@@ -111,7 +111,7 @@ At list prices of `gemini-3.8-flash` ($0.75 per million input tokens, $3.75 per 
 
 ## 9. Not done
 
-- **A test with another buyer model.** So far every conclusion holds for one model only.
+- **More models.** A second buyer model was tested once, on the finished pages of the first, and its lift rests on 5 products. The agents that repair the pages were run with one model only.
 - **A comparison with a single agent.**
 - **How often real pages have gaps.** The gaps here were made by deleting text.
 - **A manual check of the final texts.** Unsupported statements were counted by the same verification agent, which may have the same blind spots.

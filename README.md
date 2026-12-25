@@ -4,7 +4,7 @@ More and more shopping is done by AI agents. Shelf finds out why such an agent p
 
 It runs a simulated shop. Buyer agents shop in it with a customer's need and a set of tools. Other agents diagnose why they passed over an item, ask the merchant for what the page leaves out, rewrite the page and check every new statement. Then different customers shop with the old and the new page, everything else being equal.
 
-**Main result.** One attribute was deleted from each of 175 real product pages. After the agents had worked on the pages, simulated buyers chose the item in 26.3% of the trips instead of 21.7%, a difference of +4.6 percentage points (95% interval +1.4 to +7.7). That is 47% of what restoring the original pages brings. The target set beforehand was 50%, so this one was missed.
+**Main result.** One attribute was deleted from each of 175 real product pages. After the agents had worked on the pages, simulated buyers chose the item in 26.3% of the trips instead of 21.7%, a difference of +4.6 percentage points (95% interval +1.4 to +7.7). That is 47% of what restoring the original pages brings. The target set beforehand was 50%, so this one was missed. Buyers played by another model, which had no part in the repairs, also chose the repaired pages more often: 25.7% instead of 22.9%, +2.9 (+0.4 to +5.4).
 
 ## How it works
 
@@ -42,7 +42,7 @@ Some decisions behind this:
 
 ## Results
 
-All rules were set before the paid run in question. The paid runs cost $11.11 in total, with `gemini-3.8-flash` as the agents and `gemini-decision-2` for the Decisions API.
+All rules were set before the paid run in question. The paid runs cost $11.40 in total, with `gemini-3.8-flash` as the agents, `gemini-decision-2` for the Decisions API and `deepseek-flash` as the second buyer.
 
 | Question | Rule | Found | |
 | --- | --- | --- | --- |
@@ -52,6 +52,9 @@ All rules were set before the paid run in question. The paid runs cost $11.11 in
 | Pages with a deleted attribute that the gap finder flags | at least 80% | 69 of 175 (39.4%) | **fail** |
 | Original pages that it flags | at most 20% | 9 of 175 (5.1%) | pass |
 | Unsupported statements in the final texts | at most 2% | 2 of 256 (0.8%) | pass |
+| **[The same pages with a second buyer model](results/second-buyer.md)** | | | |
+| Original page chosen more often than the page with the gap | interval above 0 | 22.9% → 29.7%, +6.9 [+2.4, +11.3] | pass |
+| Agents' page chosen more often than the page with the gap | interval above 0 | 22.9% → 25.7%, +2.9 [+0.4, +5.4] | pass |
 | **[Loop on 12 handmade scenes](results/loop.md)** | | | |
 | Agents' page chosen more often than the flawed page | interval above 0 | 27.8% → 55.6%, +27.8 [+0.9, +54.6] | pass |
 | Share of the lift of repairs by hand (+50.0) | at least 50% | 55.6% | pass |
@@ -71,13 +74,15 @@ What stands out:
 
 - **Missing information matters most.** On the handmade scenes the whole lift comes from the five pages that left something out. On real products, moving a fact from the text into the title had no clear effect.
 - **The gap finder missed its mark, partly because the mark was wrong.** Many real pages still answer the need after the word is deleted: the search says "wood", the page still says "wooden". The run was continued with the 69 flagged pages after this had been seen.
+- **The second buyer agrees, but on thin evidence.** Its lift comes from 5 products that were won and none that were lost. An exact test added afterwards gives p = 0.062.
 - **Where the deleted attribute came back, the page did as well as the original:** 22 pages, chosen 9 times each. This split was made after the fact.
 
 [docs/experiments.md](docs/experiments.md) has every experiment with its rules, results and what went wrong.
 
 ## Limits
 
-- The buyers are simulated and all use the same model. Nothing here shows an effect on real sales or on other shopping agents.
+- The buyers are simulated, by one model in most experiments and by a second one in a single test. Nothing here shows an effect on real sales or on other shopping agents.
+- Only the buyer was replaced in that test. Diagnosis, rewriting and fact check were run with Gemini only.
 - The gaps on real pages were made by deleting one attribute. How often real pages have such gaps was not measured.
 - The merchant is played by a model that knows the original page.
 - The handmade scenes, their answers and the prompts were written with the help of the same AI assistant (Claude). They serve to compare methods, not to estimate a lift in the real world. Its reviews of the real products were not checked by a person either.
@@ -129,7 +134,7 @@ uv venv && uv pip install duckdb==2.0.1
 
 ## Code
 
-TypeScript without a build step, about 3,000 lines plus tests. Dependencies point inwards.
+TypeScript without a build step, about 3,300 lines plus tests. Dependencies point inwards.
 
 ```
 cli/            commands; the only place that chooses between real and fake models
