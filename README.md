@@ -6,6 +6,10 @@ It runs a simulated shop. Buyer agents shop in it with a customer's need and a s
 
 **Main result.** One attribute was deleted from each of 175 real product pages. After the agents had worked on the pages, simulated buyers chose the item in 26.3% of the trips instead of 21.7%, a difference of +4.6 percentage points (95% interval +1.4 to +7.7). That is 47% of what restoring the original pages brings. The target set beforehand was 50%, so this one was missed. Buyers played by another model, which had no part in the repairs, also chose the repaired pages more often: 25.7% instead of 22.9%, +2.9 (+0.4 to +5.4).
 
+[![Video: one lunch box goes through Shelf](demo/cover.jpg)](demo/shelf.mp4)
+
+[Video](demo/shelf.mp4), 46 seconds, no sound: one of the handmade examples from start to finish.
+
 ## How it works
 
 ```mermaid
@@ -147,6 +151,7 @@ src/ports.ts    the interfaces between them
 handmade/       the 12 handmade scenes
 scripts/        data preparation (Python and DuckDB) and the lists of reviewed products
 results/        reports of the paid runs
+demo/           the video and the Blender scripts that make it
 ```
 
 The fake models follow known rules, so the tests can check that the pipeline finds an effect where there is one and none where there is none.

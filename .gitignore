@@ -10,3 +10,4 @@ data/
 
 # Journals and reports of runs. The reports of the paid runs are in results/
 runs/
+demo/out/
