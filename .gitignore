@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+__pycache__/
+
+# Secrets
+.env
+
+# Real products: 7 GB of third-party data that scripts/download.sh fetches, and what scripts/prepare.py makes of it
+data/
+
+# Journals and reports of runs. The reports of the paid runs are in results/
+runs/

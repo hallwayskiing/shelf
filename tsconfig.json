@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2025", "module": "NodeNext", "moduleResolution": "NodeNext", "lib": ["ES2025", "DOM"], "types": ["node"],
+    "strict": true, "noUncheckedIndexedAccess": true, "noUnusedLocals": true, "noUnusedParameters": true, "noEmit": true, "skipLibCheck": true,
+    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "verbatimModuleSyntax": true
+  },
+  "include": ["vitest.config.ts", "src", "cli", "tests"]
+}

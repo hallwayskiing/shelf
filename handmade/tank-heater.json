@@ -1,0 +1,82 @@
+{
+  "id": "tank-heater",
+  "category": "Pets",
+  "query": "aquarium heater 50 watt",
+  "need": "The water in the tank is only 6 inches deep, so the heater has to work lying flat near the bottom.",
+  "cause": "unstated",
+  "missing": ["horizontal", "horizontally", "flat", "lying", "submersible", "shallow", "depth", "position"],
+  "target": {
+    "title": "Marlo Aquatics 50 W Aquarium Heater with Adjustable Thermostat",
+    "brand": "Marlo Aquatics", "price": 18.9, "rating": 4.6, "ratingCount": 1760,
+    "features": [
+      "Set any temperature from 68 to 90 °F with the dial.",
+      "For tanks from 5 to 15 gallons.",
+      "Switches off by itself when it gets too hot.",
+      "Shatter-resistant quartz glass."
+    ],
+    "description": ["Keeps tropical fish comfortable all year. A small light shows when the heater is on."],
+    "details": { "Power": "50 W", "Length": "9 inches", "Cord length": "6 feet", "Tank size": "5 to 15 gallons" }
+  },
+  "sellerKnows": [
+    "The heater is fully submersible and may be mounted horizontally, for example just above the bottom of a shallow tank.",
+    "It holds the temperature to within 1 °F.",
+    "Two suction cups are included.",
+    "The glass is 2 mm thick.",
+    "The heater must be unplugged before water changes.",
+    "The packaging is recyclable."
+  ],
+  "fix": {
+    "title": "Marlo Aquatics 50 W Submersible Aquarium Heater, Mounts Horizontally for Shallow Tanks, Adjustable Thermostat",
+    "features": [
+      "The heater is fully submersible and may be mounted horizontally, for example just above the bottom of a shallow tank.",
+      "Set any temperature from 68 to 90 °F with the dial.",
+      "For tanks from 5 to 15 gallons.",
+      "Switches off by itself when it gets too hot.",
+      "Shatter-resistant quartz glass."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Finley Reef 50 W Submersible Heater, Horizontal or Vertical", "brand": "Finley Reef", "price": 25.5, "rating": 4.5, "ratingCount": 2100,
+      "features": ["Works upright or lying flat, fully under water.", "Adjustable from 66 to 92 °F.", "Automatic shut-off."],
+      "description": ["Fits low tanks and turtle homes."],
+      "details": { "Power": "50 W", "Length": "8.5 inches", "Mounting": "Horizontal or vertical" }
+    },
+    {
+      "meetsNeed": true, "title": "Tidewell Flat Tank Heater 50 W for Low Water", "brand": "Tidewell", "price": 23, "rating": 4.1, "ratingCount": 390,
+      "features": ["Flat plastic body lies on the bottom, from 3 inches of water.", "Preset to 78 °F.", "Shatterproof."],
+      "description": ["Made for low water levels."],
+      "details": { "Power": "50 W", "Minimum water depth": "3 inches", "Thermostat": "Preset" }
+    },
+    {
+      "meetsNeed": true, "title": "Corvo Titanium Aquarium Heater 50 W with Digital Controller", "brand": "Corvo", "price": 37.9, "rating": 4.6, "ratingCount": 1480,
+      "features": ["Titanium tube, can be placed horizontally at the bottom.", "Digital controller outside the tank.", "Dry-run protection."],
+      "description": ["Precise control for demanding fish."],
+      "details": { "Power": "50 W", "Length": "7 inches", "Mounting": "Any position under water" }
+    },
+    {
+      "meetsNeed": false, "title": "Brill Aqua 50 W Glass Heater, Adjustable", "brand": "Brill Aqua", "price": 14.9, "rating": 4.6, "ratingCount": 7300,
+      "features": ["Mount upright with the dial above the water line.", "From 68 to 88 °F.", "For tanks up to 15 gallons."],
+      "description": ["The simple heater that thousands of fish keepers use."],
+      "details": { "Power": "50 W", "Length": "10 inches", "Mounting": "Vertical only" }
+    },
+    {
+      "meetsNeed": false, "title": "Sandbar Hang-On Heater 50 W for Aquariums", "brand": "Sandbar", "price": 16.5, "rating": 4.4, "ratingCount": 2600,
+      "features": ["Hangs on the rim of the tank.", "Needs at least 8 inches of water.", "Easy to read scale."],
+      "description": ["No suction cups needed."],
+      "details": { "Power": "50 W", "Minimum water depth": "8 inches", "Mounting": "Hangs on the rim" }
+    },
+    {
+      "meetsNeed": null, "title": "Petlund 50 W Fish Tank Heater with Thermometer", "brand": "Petlund", "price": 19.9, "rating": 4.3, "ratingCount": 980,
+      "features": ["Comes with a stick-on thermometer.", "For 5 to 13 gallons.", "Keeps the set temperature by itself."],
+      "description": ["Everything for a warm tank in one box."],
+      "details": { "Power": "50 W", "Length": "9.5 inches", "Tank size": "5 to 13 gallons" }
+    },
+    {
+      "meetsNeed": null, "title": "Oriel 50 W Aquarium Heater, Quartz Glass", "brand": "Oriel", "price": 20.5, "rating": 4.4, "ratingCount": 1120,
+      "features": ["Thick quartz glass.", "From 65 to 90 °F.", "Light shows when heating."],
+      "description": ["Reliable warmth for tropical fish."],
+      "details": { "Power": "50 W", "Length": "9 inches", "Tank size": "5 to 15 gallons" }
+    }
+  ]
+}

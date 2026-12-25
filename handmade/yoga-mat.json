@@ -1,0 +1,71 @@
+{
+  "id": "yoga-mat",
+  "category": "Sports",
+  "query": "thick yoga mat",
+  "need": "The customer has sore knees and needs a mat that is at least 8 mm thick.",
+  "cause": "price",
+  "missing": [],
+  "target": {
+    "title": "Sorrel Yoga Mat, 10 mm Thick, Non-Slip, with Carrying Strap",
+    "brand": "Sorrel", "price": 62, "rating": 4.6, "ratingCount": 2080,
+    "features": [
+      "10 mm of dense foam protect knees and hips on hard floors.",
+      "Textured on both sides, so it does not slip.",
+      "Free of latex and PVC.",
+      "Carrying strap included."
+    ],
+    "description": ["Soft where you need it and firm enough for standing poses."],
+    "details": { "Thickness": "10 mm", "Size": "72 x 24 inches", "Material": "TPE foam", "Weight": "2.6 pounds" }
+  },
+  "sellerKnows": [
+    "The mat is made in Taiwan.",
+    "It comes in six colors.",
+    "The strap is cotton.",
+    "It can be wiped with soapy water."
+  ],
+  "fix": { "price": 28.5 },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Lotta Extra Thick Yoga Mat 10 mm with Strap", "brand": "Lotta", "price": 33.9, "rating": 4.5, "ratingCount": 3400,
+      "features": ["10 mm foam for sensitive joints.", "Non-slip texture.", "Strap included."],
+      "description": ["Comfort for every pose."],
+      "details": { "Thickness": "10 mm", "Size": "72 x 24 inches", "Material": "TPE foam" }
+    },
+    {
+      "meetsNeed": true, "title": "Asanova Yoga Mat for Bad Knees, 12 mm", "brand": "Asanova", "price": 35.5, "rating": 4.4, "ratingCount": 1700,
+      "features": ["12 mm, extra soft.", "Ribbed underside.", "Rolls up with an elastic band."],
+      "description": ["Gentle on knees, wrists and hips."],
+      "details": { "Thickness": "12 mm", "Size": "72 x 24 inches", "Material": "NBR foam" }
+    },
+    {
+      "meetsNeed": true, "title": "Fern & Flow Thick Exercise Mat, 8 mm, Two-Tone", "brand": "Fern & Flow", "price": 31.9, "rating": 4.5, "ratingCount": 2900,
+      "features": ["8 mm with good grip.", "Two colors show which side is up.", "Free of PVC."],
+      "description": ["For yoga, stretching and pilates."],
+      "details": { "Thickness": "8 mm", "Size": "72 x 26 inches", "Material": "TPE foam" }
+    },
+    {
+      "meetsNeed": false, "title": "Pranaline Yoga Mat Pro, 4 mm, Natural Rubber", "brand": "Pranaline", "price": 58, "rating": 4.8, "ratingCount": 7600,
+      "features": ["4 mm natural rubber with excellent grip.", "Lies flat at once.", "Lasts for years."],
+      "description": ["The mat of many teachers."],
+      "details": { "Thickness": "4 mm", "Size": "71 x 24 inches", "Material": "Natural rubber" }
+    },
+    {
+      "meetsNeed": false, "title": "Dailyfit Yoga Mat 6 mm, Many Colors", "brand": "Dailyfit", "price": 17.9, "rating": 4.6, "ratingCount": 15300,
+      "features": ["6 mm foam.", "Light and easy to clean.", "Ten colors."],
+      "description": ["A good mat for a small price."],
+      "details": { "Thickness": "6 mm", "Size": "68 x 24 inches", "Material": "PVC" }
+    },
+    {
+      "meetsNeed": null, "title": "Willowby Padded Yoga Mat with Alignment Lines", "brand": "Willowby", "price": 36.9, "rating": 4.4, "ratingCount": 1350,
+      "features": ["Lines help with hands and feet.", "Padded surface.", "Non-slip."],
+      "description": ["Find the right position every time."],
+      "details": { "Size": "72 x 24 inches", "Material": "TPE foam", "Color": "Teal" }
+    },
+    {
+      "meetsNeed": null, "title": "Kumo Foldable Yoga Mat for Travel", "brand": "Kumo", "price": 27.5, "rating": 4.3, "ratingCount": 1900,
+      "features": ["Folds to the size of a laptop.", "Suede-like surface.", "Machine washable."],
+      "description": ["Practice wherever you are."],
+      "details": { "Size": "72 x 24 inches", "Material": "Microfiber, rubber", "Color": "Lilac" }
+    }
+  ]
+}

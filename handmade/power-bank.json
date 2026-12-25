@@ -1,0 +1,80 @@
+{
+  "id": "power-bank",
+  "category": "Electronics",
+  "query": "power bank usb c",
+  "need": "The customer flies often and wants to carry it in hand luggage. It should charge a phone with a 5000 mAh battery at least three times.",
+  "cause": "unclear",
+  "missing": [],
+  "target": {
+    "title": "Voltane VX-74 Power Bank, 74 Wh Li-Po, PD 3.0, Type-C",
+    "brand": "Voltane", "price": 36.9, "rating": 4.6, "ratingCount": 2510,
+    "features": [
+      "Cell pack 3.7 V, 74 Wh nominal, 63 Wh usable at 5 V.",
+      "One full cycle of a 5000 mAh handset (19.3 Wh) uses about 20 Wh.",
+      "Below the 100 Wh threshold of IATA for carry-on without approval.",
+      "Output 20 W PD 3.0 over Type-C, 18 W QC 3.0 over Type-A."
+    ],
+    "description": ["Aluminum housing with four-stage LED indicator. Input 18 W PD, full recharge in 5 hours."],
+    "details": { "Energy": "74 Wh", "Voltage": "3.7 V", "Ports": "1 Type-C, 1 Type-A", "Weight": "12.3 oz" }
+  },
+  "sellerKnows": [
+    "The capacity printed on the device is 20,000 mAh.",
+    "It comes with a short USB-C cable.",
+    "It is certified under UL 2056.",
+    "It should be stored half full."
+  ],
+  "fix": {
+    "title": "Voltane USB-C Power Bank, Charges a 5000 mAh Phone Three Times, Allowed in Carry-On (74 Wh), 20 W Fast Charging",
+    "features": [
+      "Charges a phone with a 5000 mAh battery three times: 63 Wh usable, about 20 Wh for each charge.",
+      "Allowed in carry-on bags without approval: 74 Wh is below the airline threshold of 100 Wh.",
+      "Fast charging with 20 W over USB-C and 18 W over USB-A.",
+      "Full again in 5 hours."
+    ],
+    "description": ["Aluminum housing with four lights that show the charge."]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Jetpax Travel Power Bank 20000 mAh, Flight Approved, USB-C", "brand": "Jetpax", "price": 47.9, "rating": 4.5, "ratingCount": 4200,
+      "features": ["74 Wh, allowed in cabin bags on all airlines.", "Charges a 5000 mAh phone about three times.", "22 W fast charging."],
+      "description": ["Packed and ready for the next flight."],
+      "details": { "Capacity": "20000 mAh", "Energy": "74 Wh", "Ports": "2 USB-C, 1 USB-A" }
+    },
+    {
+      "meetsNeed": true, "title": "Ambler 24000 mAh Power Bank for Travel, USB-C 30 W", "brand": "Ambler", "price": 58, "rating": 4.6, "ratingCount": 2900,
+      "features": ["88.8 Wh, within the limit for hand luggage.", "Three to four phone charges.", "Display shows the remaining charge."],
+      "description": ["For long trips without a socket."],
+      "details": { "Capacity": "24000 mAh", "Energy": "88.8 Wh", "Weight": "17 oz" }
+    },
+    {
+      "meetsNeed": true, "title": "Kippo 20000 mAh Portable Charger, USB-C", "brand": "Kippo", "price": 41.5, "rating": 4.1, "ratingCount": 960,
+      "features": ["May be taken on planes in carry-on bags.", "Three charges for most phones.", "15 W output."],
+      "description": ["Simple power for the road."],
+      "details": { "Capacity": "20000 mAh", "Ports": "1 USB-C, 2 USB-A", "Weight": "14 oz" }
+    },
+    {
+      "meetsNeed": false, "title": "Slimo 10000 mAh Power Bank, USB-C, Pocket Size", "brand": "Slimo", "price": 22.9, "rating": 4.7, "ratingCount": 16500,
+      "features": ["Thin enough for a shirt pocket.", "Up to two phone charges.", "Allowed in hand luggage."],
+      "description": ["A day of extra power."],
+      "details": { "Capacity": "10000 mAh", "Ports": "1 USB-C, 1 USB-A", "Weight": "6.5 oz" }
+    },
+    {
+      "meetsNeed": false, "title": "Titanrock 40000 mAh Power Bank, USB-C, for Camping", "brand": "Titanrock", "price": 49.9, "rating": 4.6, "ratingCount": 5100,
+      "features": ["148 Wh, for days off the grid.", "Not permitted on most flights.", "Built-in flashlight."],
+      "description": ["Big power for the camp site."],
+      "details": { "Capacity": "40000 mAh", "Energy": "148 Wh", "Weight": "29 oz" }
+    },
+    {
+      "meetsNeed": null, "title": "Nuvo Charge 20000 mAh Power Bank with Built-In Cables", "brand": "Nuvo Charge", "price": 39.9, "rating": 4.4, "ratingCount": 3300,
+      "features": ["USB-C and Lightning cables attached.", "Charges three devices at once.", "Digital display."],
+      "description": ["Never forget a cable again."],
+      "details": { "Capacity": "20000 mAh", "Ports": "2 cables, 1 USB-C", "Color": "White" }
+    },
+    {
+      "meetsNeed": null, "title": "Sunder Solar Power Bank 20000 mAh, USB-C", "brand": "Sunder", "price": 38.5, "rating": 4.3, "ratingCount": 2400,
+      "features": ["Solar panel for emergencies.", "Splash-proof housing.", "Carabiner included."],
+      "description": ["Made for the outdoors."],
+      "details": { "Capacity": "20000 mAh", "Ports": "1 USB-C, 2 USB-A", "Weight": "16 oz" }
+    }
+  ]
+}

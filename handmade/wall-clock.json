@@ -1,0 +1,82 @@
+{
+  "id": "wall-clock",
+  "category": "Home",
+  "query": "wall clock 12 inch",
+  "need": "The clock goes above the bed of a light sleeper who wakes up from any ticking.",
+  "cause": "unstated",
+  "missing": ["silent", "quiet", "ticking", "tick", "noise", "sound", "sweep"],
+  "target": {
+    "title": "Hartwell Wall Clock, 12 Inch, White Face, Walnut Frame",
+    "brand": "Hartwell", "price": 24.9, "rating": 4.6, "ratingCount": 1890,
+    "features": [
+      "Real walnut frame, 1 inch wide.",
+      "Large black numbers that are easy to read from across the room.",
+      "Glass cover, not plastic.",
+      "Runs for about a year on one AA battery."
+    ],
+    "description": ["A calm, classic clock for any room. Hangs on a single nail or screw."],
+    "details": { "Diameter": "12 inches", "Frame": "Walnut", "Cover": "Glass", "Power": "1 AA battery" }
+  },
+  "sellerKnows": [
+    "The second hand sweeps without ticking, so the clock is silent.",
+    "The clock weighs 1.9 pounds.",
+    "The walnut comes from certified forests.",
+    "It loses less than one minute a month.",
+    "The battery is not included.",
+    "A 10 inch version has been discontinued."
+  ],
+  "fix": {
+    "title": "Hartwell Silent Wall Clock, No Ticking, 12 Inch, White Face, Walnut Frame",
+    "features": [
+      "The second hand sweeps without ticking, so the clock is silent.",
+      "Real walnut frame, 1 inch wide.",
+      "Large black numbers that are easy to read from across the room.",
+      "Glass cover, not plastic.",
+      "Runs for about a year on one AA battery."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Dorrance Silent Wall Clock 12 Inch, Non-Ticking, Wood Frame", "brand": "Dorrance", "price": 32.5, "rating": 4.5, "ratingCount": 2240,
+      "features": ["Quiet sweep movement without ticking.", "Pine frame, walnut stain.", "Glass cover."],
+      "description": ["For bedrooms and studies."],
+      "details": { "Diameter": "12 inches", "Frame": "Pine", "Movement": "Silent sweep" }
+    },
+    {
+      "meetsNeed": true, "title": "Elvane Quiet Clock for Bedrooms, 12 Inch, Metal", "brand": "Elvane", "price": 28.9, "rating": 4.2, "ratingCount": 870,
+      "features": ["No ticking sound.", "Thin metal frame.", "Glow-in-the-dark hands."],
+      "description": ["See the time at night, hear nothing."],
+      "details": { "Diameter": "12 inches", "Frame": "Metal", "Movement": "Silent" }
+    },
+    {
+      "meetsNeed": true, "title": "Kestrel & Moor Radio-Controlled Wall Clock, Silent, 12 Inch", "brand": "Kestrel & Moor", "price": 45, "rating": 4.6, "ratingCount": 1560,
+      "features": ["Sets itself by radio signal.", "Silent second hand.", "Oak frame."],
+      "description": ["Always right, never loud."],
+      "details": { "Diameter": "12 inches", "Frame": "Oak", "Movement": "Radio-controlled, silent" }
+    },
+    {
+      "meetsNeed": false, "title": "Station House Classic Wall Clock 12 Inch", "brand": "Station House", "price": 18.9, "rating": 4.7, "ratingCount": 9400,
+      "features": ["The steady tick of an old station clock.", "Steel frame.", "Numbers readable from 30 feet."],
+      "description": ["A piece of railway history for the kitchen."],
+      "details": { "Diameter": "12 inches", "Frame": "Steel", "Movement": "Quartz, ticking" }
+    },
+    {
+      "meetsNeed": false, "title": "Rowan Pendulum Wall Clock with Chime", "brand": "Rowan", "price": 39.9, "rating": 4.5, "ratingCount": 1300,
+      "features": ["Chimes every hour.", "Swinging pendulum.", "Solid wood case."],
+      "description": ["Fills the living room with a warm sound."],
+      "details": { "Diameter": "12 inches", "Frame": "Wood", "Movement": "Pendulum with chime" }
+    },
+    {
+      "meetsNeed": null, "title": "Plainfield Modern Wall Clock 12 Inch, Black", "brand": "Plainfield", "price": 22.5, "rating": 4.4, "ratingCount": 2700,
+      "features": ["Slim black frame.", "Clear face without numbers.", "Runs on one AA battery."],
+      "description": ["Less clock, more style."],
+      "details": { "Diameter": "12 inches", "Frame": "Plastic", "Color": "Black" }
+    },
+    {
+      "meetsNeed": null, "title": "Avenhill Farmhouse Clock, 12 Inch, Rustic Wood", "brand": "Avenhill", "price": 26.9, "rating": 4.5, "ratingCount": 1720,
+      "features": ["Rustic wood boards.", "Large Roman numerals.", "Ready to hang."],
+      "description": ["Country style for kitchens and hallways."],
+      "details": { "Diameter": "12 inches", "Frame": "Fir wood", "Power": "1 AA battery" }
+    }
+  ]
+}

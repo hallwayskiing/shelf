@@ -1,0 +1,82 @@
+{
+  "id": "travel-mug",
+  "category": "Kitchen",
+  "query": "insulated travel mug",
+  "need": "The mug has to fit the cup holder of an older car, which takes nothing wider than 2.9 inches at the bottom.",
+  "cause": "unstated",
+  "missing": ["base", "bottom", "diameter", "cup holder", "width", "wide"],
+  "target": {
+    "title": "Norvane Insulated Travel Mug, 16 oz, Stainless Steel, Matte Black",
+    "brand": "Norvane", "price": 21.9, "rating": 4.6, "ratingCount": 2140,
+    "features": [
+      "Double-wall vacuum insulation keeps coffee hot for 7 hours and cold drinks cold for 14 hours.",
+      "The lid locks with a slide switch and does not leak when the mug tips over.",
+      "18/8 stainless steel does not take on the taste of coffee.",
+      "The lid comes apart in three pieces for cleaning."
+    ],
+    "description": ["A plain, sturdy mug for the way to work. The powder coat gives a good grip, even with wet hands."],
+    "details": { "Capacity": "16 oz", "Material": "Stainless steel", "Color": "Matte black", "Height": "7.9 inches" }
+  },
+  "sellerKnows": [
+    "The base is 2.7 inches wide and fits standard car cup holders.",
+    "The mug weighs 11 oz when empty.",
+    "The powder coat is applied in two layers.",
+    "Spare lid seals are available for $3.",
+    "The mug is not suitable for microwaves.",
+    "It has been sold since 2021."
+  ],
+  "fix": {
+    "title": "Norvane Insulated Travel Mug, 16 oz, Fits Car Cup Holders (2.7 Inch Base), Stainless Steel, Matte Black",
+    "features": [
+      "The base is 2.7 inches wide and fits standard car cup holders.",
+      "Double-wall vacuum insulation keeps coffee hot for 7 hours and cold drinks cold for 14 hours.",
+      "The lid locks with a slide switch and does not leak when the mug tips over.",
+      "18/8 stainless steel does not take on the taste of coffee.",
+      "The lid comes apart in three pieces for cleaning."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Calder & Finch Commuter Mug 16 oz, Vacuum Insulated, Slim Base", "brand": "Calder & Finch", "price": 28.5, "rating": 4.5, "ratingCount": 1820,
+      "features": ["Slim 2.75 inch base slides into small cup holders.", "Hot for 6 hours, cold for 12 hours.", "Leakproof push-button lid."],
+      "description": ["Made for drivers who like their coffee within reach."],
+      "details": { "Capacity": "16 oz", "Base diameter": "2.75 inches", "Material": "Stainless steel" }
+    },
+    {
+      "meetsNeed": true, "title": "Tarnwick Autocup Insulated Tumbler, 14 oz", "brand": "Tarnwick", "price": 25.9, "rating": 4.2, "ratingCount": 640,
+      "features": ["Tapered shape, 2.6 inches at the bottom, for car cup holders.", "Double-wall steel keeps drinks hot for 5 hours.", "Flip lid with silicone seal."],
+      "description": ["A small tumbler that stays put on the road."],
+      "details": { "Capacity": "14 oz", "Base diameter": "2.6 inches", "Material": "Stainless steel" }
+    },
+    {
+      "meetsNeed": true, "title": "Oslet Drive 18 oz Travel Mug with Handle", "brand": "Oslet", "price": 34, "rating": 4.6, "ratingCount": 3050,
+      "features": ["2.8 inch base fits most cup holders, and the handle folds away.", "Ceramic-lined steel, hot for 8 hours.", "One-hand lid."],
+      "description": ["The big mug for long drives."],
+      "details": { "Capacity": "18 oz", "Base diameter": "2.8 inches", "Material": "Steel with ceramic lining" }
+    },
+    {
+      "meetsNeed": false, "title": "Brackley Big Sip Insulated Mug, 24 oz, Stainless Steel", "brand": "Brackley", "price": 19.9, "rating": 4.7, "ratingCount": 8900,
+      "features": ["Holds 24 oz and keeps it hot for 9 hours.", "Wide 3.5 inch base stands firmly on a desk.", "Leakproof screw lid."],
+      "description": ["Our best-selling mug for the office and the camp site."],
+      "details": { "Capacity": "24 oz", "Base diameter": "3.5 inches", "Material": "Stainless steel" }
+    },
+    {
+      "meetsNeed": false, "title": "Hollin Camp Mug with Lid, 16 oz, Insulated", "brand": "Hollin", "price": 17.5, "rating": 4.6, "ratingCount": 5200,
+      "features": ["Low and wide, 3.7 inches across, so it does not tip over.", "Hot for 4 hours.", "Press-in sipping lid."],
+      "description": ["A classic camp shape with modern insulation."],
+      "details": { "Capacity": "16 oz", "Width": "3.7 inches", "Material": "Stainless steel" }
+    },
+    {
+      "meetsNeed": null, "title": "Pellwood Thermal Mug 16 oz, Ceramic Coated", "brand": "Pellwood", "price": 23.9, "rating": 4.4, "ratingCount": 1310,
+      "features": ["Ceramic coating inside for a clean taste.", "Hot for 6 hours.", "Splash-proof slide lid."],
+      "description": ["Coffee tastes the way it should."],
+      "details": { "Capacity": "16 oz", "Material": "Steel with ceramic coating", "Color": "Sage" }
+    },
+    {
+      "meetsNeed": null, "title": "Quillon Insulated Coffee Mug with Tea Strainer, 15 oz", "brand": "Quillon", "price": 24.5, "rating": 4.3, "ratingCount": 770,
+      "features": ["Comes with a steel strainer for loose tea.", "Hot for 6 hours, cold for 10 hours.", "Twist lid."],
+      "description": ["One mug for coffee and tea."],
+      "details": { "Capacity": "15 oz", "Material": "Stainless steel", "Color": "Graphite" }
+    }
+  ]
+}

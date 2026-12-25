@@ -1,0 +1,82 @@
+{
+  "id": "lunch-box",
+  "category": "Kitchen",
+  "query": "kids bento lunch box",
+  "need": "The parents wash everything in the dishwasher and will not clean a lunch box by hand.",
+  "cause": "unstated",
+  "missing": ["dishwasher", "washing", "wash", "cleaning"],
+  "target": {
+    "title": "Pipkin Kids Bento Lunch Box, 5 Compartments, Leakproof, Blue",
+    "brand": "Pipkin", "price": 19.9, "rating": 4.7, "ratingCount": 3120,
+    "features": [
+      "Five compartments keep snacks, fruit and sandwiches apart.",
+      "The silicone seal keeps yogurt and dips in their place.",
+      "Latches that small hands can open.",
+      "Free of BPA and phthalates."
+    ],
+    "description": ["Lunch arrives the way it was packed. Holds a full lunch for children from 3 to 10 years."],
+    "details": { "Material": "Tritan plastic, silicone", "Compartments": "5", "Weight": "1.2 pounds", "Color": "Blue" }
+  },
+  "sellerKnows": [
+    "The whole box, including the lid and the seal, is dishwasher safe on the top rack.",
+    "It holds 33 oz in total.",
+    "The latches were tested 10,000 times.",
+    "Replacement seals cost $4.",
+    "It fits into most insulated lunch bags.",
+    "Name stickers are included."
+  ],
+  "fix": {
+    "title": "Pipkin Kids Bento Lunch Box, Dishwasher Safe Including Lid, 5 Compartments, Leakproof, Blue",
+    "features": [
+      "The whole box, including the lid and the seal, is dishwasher safe on the top rack.",
+      "Five compartments keep snacks, fruit and sandwiches apart.",
+      "The silicone seal keeps yogurt and dips in their place.",
+      "Latches that small hands can open.",
+      "Free of BPA and phthalates."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Tumblewood Bento Box for Kids, Dishwasher Safe, 4 Compartments", "brand": "Tumblewood", "price": 26.5, "rating": 4.6, "ratingCount": 2750,
+      "features": ["Box and lid go into the dishwasher.", "Leakproof between compartments.", "Easy latches."],
+      "description": ["Less washing up after school."],
+      "details": { "Material": "Tritan plastic", "Compartments": "4", "Dishwasher safe": "Yes" }
+    },
+    {
+      "meetsNeed": true, "title": "Orla Steel Lunch Box for Children, 3 Compartments", "brand": "Orla", "price": 29.9, "rating": 4.4, "ratingCount": 930,
+      "features": ["Stainless steel, fully dishwasher safe.", "Light clip lid.", "Not leakproof for liquids."],
+      "description": ["Lasts through the school years."],
+      "details": { "Material": "Stainless steel", "Compartments": "3", "Dishwasher safe": "Yes" }
+    },
+    {
+      "meetsNeed": true, "title": "Snackadoo Kids Lunch Box with 6 Compartments, Dinosaur", "brand": "Snackadoo", "price": 23.9, "rating": 4.1, "ratingCount": 680,
+      "features": ["All parts are safe in the dishwasher.", "Dinosaur print.", "Six small compartments."],
+      "description": ["For children who like a bit of everything."],
+      "details": { "Material": "Plastic", "Compartments": "6", "Dishwasher safe": "Yes" }
+    },
+    {
+      "meetsNeed": false, "title": "Merry Munch Bento Box Kids, 5 Compartments, Leakproof", "brand": "Merry Munch", "price": 16.9, "rating": 4.7, "ratingCount": 11200,
+      "features": ["Leakproof lid with one-piece seal.", "Hand wash only.", "Fun colors and stickers."],
+      "description": ["The favorite in school yards."],
+      "details": { "Material": "Plastic", "Compartments": "5", "Care": "Hand wash" }
+    },
+    {
+      "meetsNeed": false, "title": "Woodlet Bamboo Lid Lunch Box for Kids", "brand": "Woodlet", "price": 21.5, "rating": 4.5, "ratingCount": 1900,
+      "features": ["Lid of real bamboo doubles as a plate.", "Wash the lid by hand, the box may go into the dishwasher.", "Two compartments."],
+      "description": ["A natural look for the lunch break."],
+      "details": { "Material": "Plastic, bamboo", "Compartments": "2", "Care": "Lid: hand wash" }
+    },
+    {
+      "meetsNeed": null, "title": "Bramley Kids Bento Lunch Box with Insulated Cup", "brand": "Bramley", "price": 27.9, "rating": 4.5, "ratingCount": 2050,
+      "features": ["Insulated cup keeps soup warm for 4 hours.", "Four compartments around the cup.", "Leakproof."],
+      "description": ["Warm and cold lunch in one box."],
+      "details": { "Material": "Plastic, steel", "Compartments": "4", "Color": "Green" }
+    },
+    {
+      "meetsNeed": null, "title": "Kiddo Pack Lunch Box Set with Bag and Bottle", "brand": "Kiddo Pack", "price": 24.9, "rating": 4.3, "ratingCount": 1430,
+      "features": ["Box, insulated bag and bottle in matching colors.", "Four compartments.", "Free of BPA."],
+      "description": ["The complete set for the first day of school."],
+      "details": { "Material": "Plastic, polyester", "Compartments": "4", "Color": "Pink" }
+    }
+  ]
+}

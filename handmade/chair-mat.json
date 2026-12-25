@@ -1,0 +1,80 @@
+{
+  "id": "chair-mat",
+  "category": "Office",
+  "query": "office chair mat 36 x 48",
+  "need": "The mat goes on a hardwood floor and must neither scratch it nor slide around.",
+  "cause": "unclear",
+  "missing": [],
+  "target": {
+    "title": "Corden Floor Protector 36 x 48, Series 2 Type H, Clear",
+    "brand": "Corden", "price": 34.9, "rating": 4.6, "ratingCount": 1940,
+    "features": [
+      "Type H: plain underside with anti-slip coating, rated for rigid floor coverings, class 2 (see table).",
+      "Type C (sold separately): underside with grippers for class 1.",
+      "Class 2 includes hardwood, laminate and tile. Class 1 includes carpet up to 0.4 inch.",
+      "The coating leaves no marks on lacquered surfaces."
+    ],
+    "description": ["Polycarbonate, 0.08 inch. Check the class of your floor before ordering, because the types cannot be exchanged once unrolled."],
+    "details": { "Size": "36 x 48 inches", "Type": "H", "Material": "Polycarbonate", "Thickness": "0.08 inch" }
+  },
+  "sellerKnows": [
+    "The mat carries chairs with up to 300 pounds.",
+    "It is shipped flat.",
+    "The material does not smell.",
+    "Corners are rounded."
+  ],
+  "fix": {
+    "title": "Corden Chair Mat for Hardwood Floors, 36 x 48, Non-Slip, Leaves No Marks, Clear",
+    "features": [
+      "For hardwood, laminate and tile.",
+      "Plain underside without grippers, so it does not scratch. The anti-slip coating keeps it in place.",
+      "The coating leaves no marks on lacquered surfaces.",
+      "Not for carpet: there is a separate version with grippers."
+    ],
+    "description": ["Polycarbonate, 0.08 inch."]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Glidewell Chair Mat for Hardwood Floors, 36 x 48, Anti-Slip", "brand": "Glidewell", "price": 45.9, "rating": 4.5, "ratingCount": 3600,
+      "features": ["Made for hardwood, tile and laminate.", "Grips the floor without glue or spikes.", "Chairs roll easily."],
+      "description": ["Protects the floor you paid for."],
+      "details": { "Size": "36 x 48 inches", "Material": "Polycarbonate", "Floor": "Hard floors" }
+    },
+    {
+      "meetsNeed": true, "title": "Ostrava Tempered Glass Chair Mat 36 x 48", "brand": "Ostrava", "price": 89, "rating": 4.7, "ratingCount": 1500,
+      "features": ["Glass never dents.", "Silicone pads protect hardwood and keep it in place.", "Holds 1,000 pounds."],
+      "description": ["The last chair mat you will buy."],
+      "details": { "Size": "36 x 48 inches", "Material": "Tempered glass", "Floor": "All floors" }
+    },
+    {
+      "meetsNeed": true, "title": "Tamsin Woven Office Chair Mat for Hard Floors, 36 x 48, Gray", "brand": "Tamsin", "price": 41.5, "rating": 4.1, "ratingCount": 1250,
+      "features": ["Soft felt look, for hardwood and laminate.", "Non-slip backing that does not scratch.", "Quiet under casters."],
+      "description": ["Looks like a rug."],
+      "details": { "Size": "36 x 48 inches", "Material": "Polyester", "Floor": "Hard floors" }
+    },
+    {
+      "meetsNeed": false, "title": "Rollmaster Chair Mat for Carpet, 36 x 48, with Grippers", "brand": "Rollmaster", "price": 29.9, "rating": 4.6, "ratingCount": 12700,
+      "features": ["Spiked underside holds on to carpet.", "Not for hard floors.", "Lip fits under the desk."],
+      "description": ["The best-selling mat for carpeted offices."],
+      "details": { "Size": "36 x 48 inches", "Material": "PVC", "Floor": "Carpet" }
+    },
+    {
+      "meetsNeed": false, "title": "Basicline PVC Chair Mat 36 x 48, Transparent", "brand": "Basicline", "price": 24.5, "rating": 4.2, "ratingCount": 4400,
+      "features": ["Low price, does the job.", "Smooth on both sides, fix it with tape on hard floors.", "Cut to size."],
+      "description": ["For the home office on a budget."],
+      "details": { "Size": "36 x 48 inches", "Material": "PVC", "Anti-slip": "No" }
+    },
+    {
+      "meetsNeed": null, "title": "Dunmore Desk Chair Mat, 36 x 48, Heavy Duty", "brand": "Dunmore", "price": 37.9, "rating": 4.4, "ratingCount": 2100,
+      "features": ["Extra thick material.", "Does not yellow.", "Rolls out flat within a day."],
+      "description": ["Built for daily use."],
+      "details": { "Size": "36 x 48 inches", "Material": "PVC", "Thickness": "0.12 inch" }
+    },
+    {
+      "meetsNeed": null, "title": "Everly Home Office Chair Mat 36 x 48, Marble Print", "brand": "Everly", "price": 39.9, "rating": 4.3, "ratingCount": 940,
+      "features": ["Marble print on top.", "Wipes clean.", "Matches bright rooms."],
+      "description": ["Pretty and practical."],
+      "details": { "Size": "36 x 48 inches", "Material": "PVC", "Color": "White marble" }
+    }
+  ]
+}

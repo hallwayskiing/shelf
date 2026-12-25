@@ -1,0 +1,20 @@
+{
+  "name": "shelf",
+  "description": "Finds out why AI shopping agents pass over a product, repairs its page and measures the effect",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "pilot": "node --env-file-if-exists=.env cli/pilot.ts",
+    "headroom": "node --env-file-if-exists=.env cli/headroom.ts",
+    "repairs": "node --env-file-if-exists=.env cli/repairs.ts",
+    "loop": "node --env-file-if-exists=.env cli/loop.ts",
+    "recover": "node --env-file-if-exists=.env cli/recover.ts",
+    "exam": "node --env-file-if-exists=.env cli/exam.ts",
+    "calibrate": "node cli/calibrate.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "@google/genai": "^3.12.0", "zod": "^4.6.7" },
+  "devDependencies": { "@types/node": "^26.6.12", "typescript": "^7.1.2", "vitest": "^5.1.2" }
+}

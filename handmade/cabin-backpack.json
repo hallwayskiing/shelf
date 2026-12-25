@@ -1,0 +1,87 @@
+{
+  "id": "cabin-backpack",
+  "category": "Travel",
+  "query": "travel backpack with laptop compartment",
+  "need": "It has to pass as the free under-seat bag of a budget airline, which allows at most 40 x 25 x 20 cm.",
+  "cause": "buried",
+  "missing": ["40", "size", "under seat", "underseat", "cabin", "dimensions", "airline"],
+  "target": {
+    "title": "Wayfold Travel Backpack with Laptop Compartment, Water-Repellent, Gray",
+    "brand": "Wayfold", "price": 42.9, "rating": 4.6, "ratingCount": 2670,
+    "features": [
+      "Padded compartment for laptops up to 15.6 inches.",
+      "Opens flat like a suitcase.",
+      "Water-repellent recycled polyester.",
+      "Hidden pocket for passport and wallet."
+    ],
+    "description": [
+      "Packs for a long weekend and still looks good in a meeting. The back panel is ventilated, and the straps can be tucked away.",
+      "Two side pockets hold bottles or an umbrella. A strap on the back slides over the handle of a suitcase. The zippers can be locked. Measures 40 x 25 x 20 cm when full, the size that budget airlines accept as a free under-seat bag. Wipe clean with a damp cloth."
+    ],
+    "details": { "Volume": "20 liters", "Material": "Recycled polyester", "Laptop size": "15.6 inches", "Color": "Gray" }
+  },
+  "sellerKnows": [
+    "The backpack weighs 1.9 pounds.",
+    "The zippers are from a Japanese maker.",
+    "There is a two-year warranty.",
+    "A black version is sold as well."
+  ],
+  "fix": {
+    "title": "Wayfold Travel Backpack 40 x 25 x 20 cm, Free Under-Seat Bag on Budget Airlines, with Laptop Compartment, Gray",
+    "features": [
+      "Measures 40 x 25 x 20 cm when full, the size that budget airlines accept as a free under-seat bag.",
+      "Padded compartment for laptops up to 15.6 inches.",
+      "Opens flat like a suitcase.",
+      "Water-repellent recycled polyester.",
+      "Hidden pocket for passport and wallet."
+    ],
+    "description": [
+      "Packs for a long weekend and still looks good in a meeting. The back panel is ventilated, and the straps can be tucked away.",
+      "Two side pockets hold bottles or an umbrella. A strap on the back slides over the handle of a suitcase. The zippers can be locked. Wipe clean with a damp cloth."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Skylark Underseat Cabin Backpack 40x25x20 cm with Laptop Sleeve", "brand": "Skylark", "price": 54.9, "rating": 4.5, "ratingCount": 3900,
+      "features": ["Exactly 40 x 25 x 20 cm, fits under the seat.", "Laptop sleeve up to 15 inches.", "Opens like a suitcase."],
+      "description": ["No more bag fees."],
+      "details": { "Size": "40 x 25 x 20 cm", "Volume": "20 liters", "Material": "Polyester" }
+    },
+    {
+      "meetsNeed": true, "title": "Hopper Cabin Bag Backpack for Budget Airlines, 14 Inch Laptop", "brand": "Hopper", "price": 48.5, "rating": 4.2, "ratingCount": 1100,
+      "features": ["Free under-seat size, 40 x 24 x 19 cm.", "Holds laptops up to 14 inches.", "Light, only 1.5 pounds."],
+      "description": ["Fly cheap, pack light."],
+      "details": { "Size": "40 x 24 x 19 cm", "Volume": "18 liters", "Material": "Nylon" }
+    },
+    {
+      "meetsNeed": true, "title": "Montclair & Rye Leather Trim Travel Backpack, Underseat Size", "brand": "Montclair & Rye", "price": 96, "rating": 4.6, "ratingCount": 1450,
+      "features": ["40 x 25 x 20 cm, accepted under the seat.", "Leather trim, cotton canvas.", "Laptop compartment up to 15.6 inches."],
+      "description": ["Business class looks on any fare."],
+      "details": { "Size": "40 x 25 x 20 cm", "Volume": "19 liters", "Material": "Canvas, leather" }
+    },
+    {
+      "meetsNeed": false, "title": "Trekson Travel Backpack 35 L with Laptop Compartment", "brand": "Trekson", "price": 38.9, "rating": 4.7, "ratingCount": 13900,
+      "features": ["35 liters for a whole week.", "Laptop compartment up to 17 inches.", "USB port for your power bank."],
+      "description": ["The one bag for everything."],
+      "details": { "Size": "50 x 32 x 22 cm", "Volume": "35 liters", "Material": "Polyester" }
+    },
+    {
+      "meetsNeed": false, "title": "Urbanite Laptop Backpack 15.6 Inch, Anti-Theft", "brand": "Urbanite", "price": 35.5, "rating": 4.6, "ratingCount": 9200,
+      "features": ["Combination lock.", "Laptop and tablet pockets.", "46 cm tall for office folders."],
+      "description": ["For the commute."],
+      "details": { "Size": "46 x 30 x 15 cm", "Volume": "22 liters", "Material": "Polyester" }
+    },
+    {
+      "meetsNeed": null, "title": "Ferrow Weekender Backpack with Laptop Pocket and Shoe Compartment", "brand": "Ferrow", "price": 46.9, "rating": 4.5, "ratingCount": 2800,
+      "features": ["Separate compartment for shoes.", "Laptop pocket up to 15.6 inches.", "Wet pocket for swimwear."],
+      "description": ["From the office to the weekend."],
+      "details": { "Volume": "26 liters", "Material": "Polyester", "Color": "Navy" }
+    },
+    {
+      "meetsNeed": null, "title": "Ilsa Women's Travel Backpack with Laptop Compartment", "brand": "Ilsa", "price": 44.5, "rating": 4.4, "ratingCount": 3150,
+      "features": ["Slim straps for narrow shoulders.", "Laptop compartment up to 15 inches.", "Nine pockets."],
+      "description": ["Everything in its place."],
+      "details": { "Volume": "24 liters", "Material": "Nylon", "Color": "Sand" }
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "baby-gate",
+  "category": "Baby",
+  "query": "baby gate for 36 inch opening",
+  "need": "The gate goes at the top of a staircase.",
+  "cause": "unclear",
+  "missing": [],
+  "target": {
+    "title": "Tolliver Dual-Mode Safety Gate PM/HM, 29-40 Inches, White Steel",
+    "brand": "Tolliver", "price": 44.9, "rating": 4.6, "ratingCount": 2060,
+    "features": [
+      "PM mode: tension-mounted between two walls. Not to be used where there is a drop.",
+      "HM mode: fixed to the wall with the four screws from bag B, suitable for landings with a drop on one side.",
+      "The door closes and locks by itself and can be set to open away from the drop.",
+      "No bar at the bottom in HM mode."
+    ],
+    "description": ["Refer to the chart in the manual to choose the mode. Steel tubes, 30 inches high."],
+    "details": { "Width": "29 to 40 inches", "Height": "30 inches", "Material": "Steel", "Mounting": "PM or HM" }
+  },
+  "sellerKnows": [
+    "The gate meets the ASTM F1004 standard.",
+    "Extension panels are available.",
+    "The gate weighs 13 pounds.",
+    "Assembly takes about 20 minutes."
+  ],
+  "fix": {
+    "title": "Tolliver Baby Gate for the Top of Stairs, Screws to the Wall, 29-40 Inches, White Steel",
+    "features": [
+      "Suitable for the top of stairs: fix it to the wall with the four screws that are included.",
+      "The door closes and locks by itself and can be set to open away from the stairs.",
+      "No bar at the bottom to trip over when it is screwed to the wall.",
+      "In doorways without a drop you can also mount it by tension, without screws."
+    ],
+    "description": ["Steel tubes, 30 inches high."]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Halden Top of Stairs Baby Gate, 28-42 Inches, Hardware Mounted", "brand": "Halden", "price": 59.9, "rating": 4.5, "ratingCount": 3100,
+      "features": ["Made for the top of stairs, screws into wall or banister.", "Opens in one direction only, away from the stairs.", "Closes by itself."],
+      "description": ["Safety where it matters most."],
+      "details": { "Width": "28 to 42 inches", "Height": "31 inches", "Material": "Steel" }
+    },
+    {
+      "meetsNeed": true, "title": "Fenwick Wooden Stair Gate, 27-41 Inches", "brand": "Fenwick", "price": 54.5, "rating": 4.2, "ratingCount": 890,
+      "features": ["Safe at the top and bottom of stairs with the screws provided.", "Beech wood.", "Latch for one hand."],
+      "description": ["Looks good in old houses."],
+      "details": { "Width": "27 to 41 inches", "Height": "29 inches", "Material": "Beech" }
+    },
+    {
+      "meetsNeed": true, "title": "Roll-Away Retractable Gate for Stairs, up to 55 Inches", "brand": "Nesbit", "price": 72, "rating": 4.4, "ratingCount": 1750,
+      "features": ["Mesh gate rolls up when not in use.", "Approved for the top of stairs.", "Screws included."],
+      "description": ["Disappears when guests come."],
+      "details": { "Width": "up to 55 inches", "Height": "33 inches", "Material": "Mesh, aluminum" }
+    },
+    {
+      "meetsNeed": false, "title": "Easystep Pressure Baby Gate, 29-39 Inches, No Drilling", "brand": "Easystep", "price": 36.9, "rating": 4.7, "ratingCount": 14800,
+      "features": ["Up in ten minutes without drilling.", "Closes by itself.", "Do not use at the top of stairs."],
+      "description": ["The easy gate for doorways."],
+      "details": { "Width": "29 to 39 inches", "Height": "30 inches", "Mounting": "Pressure" }
+    },
+    {
+      "meetsNeed": false, "title": "Bumble Extra Tall Walk-Through Gate, Pressure Mounted, 29-38 Inches", "brand": "Bumble", "price": 47.5, "rating": 4.6, "ratingCount": 5300,
+      "features": ["36 inches tall.", "For doorways, hallways and the bottom of stairs.", "Double lock."],
+      "description": ["Also stops big dogs."],
+      "details": { "Width": "29 to 38 inches", "Height": "36 inches", "Mounting": "Pressure" }
+    },
+    {
+      "meetsNeed": null, "title": "Lindqvist Safety Gate for Children and Pets, 28-40 Inches", "brand": "Lindqvist", "price": 49.9, "rating": 4.4, "ratingCount": 1600,
+      "features": ["Quiet closing door.", "Powder-coated steel.", "Extends with side panels."],
+      "description": ["Keeps children and pets where they are safe."],
+      "details": { "Width": "28 to 40 inches", "Height": "30 inches", "Material": "Steel" }
+    },
+    {
+      "meetsNeed": null, "title": "Cotley Auto-Close Baby Gate, 30-41 Inches, Gray", "brand": "Cotley", "price": 46.5, "rating": 4.3, "ratingCount": 1180,
+      "features": ["Swings shut from any angle.", "Stays open at 90 degrees.", "Modern gray finish."],
+      "description": ["Fits in with your home."],
+      "details": { "Width": "30 to 41 inches", "Height": "30 inches", "Color": "Gray" }
+    }
+  ]
+}

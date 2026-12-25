@@ -1,0 +1,81 @@
+{
+  "id": "clamp-lamp",
+  "category": "Office",
+  "query": "clamp desk lamp",
+  "need": "The lamp has to be clamped to a desk top that is 2.2 inches thick.",
+  "cause": "unstated",
+  "missing": ["clamp", "thick", "thickness", "opening", "opens"],
+  "target": {
+    "title": "Lumeris Swing Arm Desk Lamp with Clamp, Dimmable LED, Black",
+    "brand": "Lumeris", "price": 32.9, "rating": 4.6, "ratingCount": 2380,
+    "features": [
+      "Three color temperatures and ten brightness levels.",
+      "The long arm swings over the whole desk and stays where you put it.",
+      "Remembers the last setting.",
+      "Metal arm and metal clamp."
+    ],
+    "description": ["Good light without taking up space on the desk. The LEDs do not flicker."],
+    "details": { "Power": "12 W", "Arm length": "32 inches", "Material": "Aluminum", "Color": "Black" }
+  },
+  "sellerKnows": [
+    "The clamp opens up to 2.4 inches.",
+    "The cable is 5 feet long.",
+    "The LEDs last about 30,000 hours.",
+    "A white version is planned.",
+    "The lamp head turns by 270 degrees.",
+    "The power adapter is included."
+  ],
+  "fix": {
+    "title": "Lumeris Swing Arm Desk Lamp, Clamp for Desk Tops up to 2.4 Inches Thick, Dimmable LED, Black",
+    "features": [
+      "The clamp opens up to 2.4 inches.",
+      "Three color temperatures and ten brightness levels.",
+      "The long arm swings over the whole desk and stays where you put it.",
+      "Remembers the last setting."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Veska Architect Clamp Lamp, LED, for Thick Desks", "brand": "Veska", "price": 42.5, "rating": 4.5, "ratingCount": 1650,
+      "features": ["The clamp fits desk tops up to 2.5 inches thick.", "Four color temperatures, stepless dimming.", "Spring-balanced metal arm."],
+      "description": ["For heavy wooden desks and workbenches."],
+      "details": { "Power": "14 W", "Clamp opening": "2.5 inches", "Arm length": "30 inches" }
+    },
+    {
+      "meetsNeed": true, "title": "Hanno Workbench Lamp with Large Clamp", "brand": "Hanno", "price": 38, "rating": 4.1, "ratingCount": 510,
+      "features": ["Steel clamp opens to 3 inches.", "One bright setting, neutral white.", "Rubber pads protect the table."],
+      "description": ["Made for the workshop, fine at the desk."],
+      "details": { "Power": "15 W", "Clamp opening": "3 inches", "Dimmable": "No" }
+    },
+    {
+      "meetsNeed": true, "title": "Aldine Studio LED Desk Lamp with Clamp and Wireless Charger", "brand": "Aldine", "price": 64.9, "rating": 4.6, "ratingCount": 2900,
+      "features": ["Clamp for desk tops from 0.4 to 2.4 inches.", "Charging pad for phones in the foot of the arm.", "App control."],
+      "description": ["Light and power in one place."],
+      "details": { "Power": "13 W", "Clamp opening": "2.4 inches", "Arm length": "31 inches" }
+    },
+    {
+      "meetsNeed": false, "title": "Pikko LED Clamp Lamp, Dimmable, Flexible Neck", "brand": "Pikko", "price": 21.9, "rating": 4.6, "ratingCount": 9800,
+      "features": ["Clips onto tables and shelves up to 1.6 inches thick.", "Three colors, ten levels.", "USB powered."],
+      "description": ["The small lamp that goes anywhere."],
+      "details": { "Power": "7 W", "Clamp opening": "1.6 inches", "Neck length": "16 inches" }
+    },
+    {
+      "meetsNeed": false, "title": "Solgren Swing Arm Lamp with Clamp, Eye-Caring LED", "brand": "Solgren", "price": 29.9, "rating": 4.7, "ratingCount": 6100,
+      "features": ["Clamp for desk tops up to 1.9 inches.", "Five color temperatures, stepless dimming.", "Timer switches off after 40 minutes."],
+      "description": ["Easy on the eyes on long evenings."],
+      "details": { "Power": "12 W", "Clamp opening": "1.9 inches", "Arm length": "31 inches" }
+    },
+    {
+      "meetsNeed": null, "title": "Merrow Clamp-On Desk Light, LED, Touch Control", "brand": "Merrow", "price": 34.5, "rating": 4.4, "ratingCount": 1240,
+      "features": ["Touch strip for brightness and color.", "Slim metal arm with two joints.", "Night light setting."],
+      "description": ["Clean lines for a clean desk."],
+      "details": { "Power": "10 W", "Arm length": "28 inches", "Material": "Aluminum" }
+    },
+    {
+      "meetsNeed": null, "title": "Jasko Home Office Lamp with Clamp and Remote", "brand": "Jasko", "price": 36.9, "rating": 4.3, "ratingCount": 860,
+      "features": ["Remote control for brightness and color.", "Extra wide light bar.", "Solid clamp with soft pads."],
+      "description": ["Lights two screens evenly."],
+      "details": { "Power": "18 W", "Light bar width": "17 inches", "Material": "Aluminum" }
+    }
+  ]
+}

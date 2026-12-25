@@ -1,0 +1,87 @@
+{
+  "id": "dog-raincoat",
+  "category": "Pets",
+  "query": "dog raincoat medium",
+  "need": "The dog always wears a harness, and the leash has to be clipped to the harness through the coat.",
+  "cause": "buried",
+  "missing": ["harness", "leash", "opening", "hole"],
+  "target": {
+    "title": "Barkley & Storm Dog Raincoat with Hood, Medium, Yellow",
+    "brand": "Barkley & Storm", "price": 23.9, "rating": 4.6, "ratingCount": 1830,
+    "features": [
+      "Waterproof shell with taped seams.",
+      "Mesh lining keeps the dog from getting too warm.",
+      "Reflective stripes for walks in the dark.",
+      "Folds into its own pocket."
+    ],
+    "description": [
+      "For wet walks in every season. The hood can be folded back and has a clear rim, so the dog can see to the side.",
+      "Two elastic loops hold the coat at the hind legs. The belly strap is adjustable with hook-and-loop tape. A zipped opening between the shoulders lets you clip the leash to a harness under the coat. Machine wash cold, hang to dry."
+    ],
+    "details": { "Size": "Medium", "Back length": "16 inches", "Material": "Polyester", "Color": "Yellow" }
+  },
+  "sellerKnows": [
+    "The coat weighs 6 oz.",
+    "It comes in four sizes.",
+    "The reflective stripes survive about 50 washes.",
+    "The yellow does not fade."
+  ],
+  "fix": {
+    "title": "Barkley & Storm Dog Raincoat with Zipped Leash Opening for Harness, Hood, Medium, Yellow",
+    "features": [
+      "A zipped opening between the shoulders lets you clip the leash to a harness under the coat.",
+      "Waterproof shell with taped seams.",
+      "Mesh lining keeps the dog from getting too warm.",
+      "Reflective stripes for walks in the dark.",
+      "Folds into its own pocket."
+    ],
+    "description": [
+      "For wet walks in every season. The hood can be folded back and has a clear rim, so the dog can see to the side.",
+      "Two elastic loops hold the coat at the hind legs. The belly strap is adjustable with hook-and-loop tape. Machine wash cold, hang to dry."
+    ]
+  },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Puddlepaw Dog Rain Jacket with Harness Hole, Medium", "brand": "Puddlepaw", "price": 31.5, "rating": 4.5, "ratingCount": 2400,
+      "features": ["Covered opening for harness and leash.", "Waterproof and windproof.", "Reflective trim."],
+      "description": ["Harness on, jacket over it, off you go."],
+      "details": { "Size": "Medium", "Back length": "16 inches", "Material": "Nylon" }
+    },
+    {
+      "meetsNeed": true, "title": "Dapple Rain Poncho for Dogs, Medium, Leash Slot", "brand": "Dapple", "price": 27.9, "rating": 4.1, "ratingCount": 720,
+      "features": ["Slot on the back for the leash of a harness.", "Slips over the head.", "Packs small."],
+      "description": ["Quick cover for sudden showers."],
+      "details": { "Size": "Medium", "Back length": "15 inches", "Material": "Polyester" }
+    },
+    {
+      "meetsNeed": true, "title": "Fjordhund Expedition Dog Coat, Waterproof, Medium", "brand": "Fjordhund", "price": 58, "rating": 4.7, "ratingCount": 1650,
+      "features": ["Two-way zip opening for harness and leash.", "Three-layer fabric.", "Covers the belly."],
+      "description": ["For dogs that go out in anything."],
+      "details": { "Size": "Medium", "Back length": "17 inches", "Material": "Three-layer nylon" }
+    },
+    {
+      "meetsNeed": false, "title": "Splashy Tails Dog Raincoat with Hood, Medium", "brand": "Splashy Tails", "price": 17.9, "rating": 4.6, "ratingCount": 10400,
+      "features": ["Fully closed back keeps out every drop.", "Attach the leash to the collar.", "Clear pocket for treats."],
+      "description": ["The bright coat that everyone asks about."],
+      "details": { "Size": "Medium", "Back length": "16 inches", "Material": "PU" }
+    },
+    {
+      "meetsNeed": false, "title": "Mossbank Waxed Cotton Dog Coat, Medium", "brand": "Mossbank", "price": 34.9, "rating": 4.6, "ratingCount": 2200,
+      "features": ["Traditional waxed cotton.", "Closed back, to be worn with a collar.", "Corduroy collar."],
+      "description": ["Country style for town dogs."],
+      "details": { "Size": "Medium", "Back length": "16 inches", "Material": "Waxed cotton" }
+    },
+    {
+      "meetsNeed": null, "title": "Zippity Dog Slicker, Medium, Reflective", "brand": "Zippity", "price": 25.5, "rating": 4.4, "ratingCount": 1950,
+      "features": ["Bright reflective print.", "Snap buttons at the chest.", "Light and quick to dry."],
+      "description": ["Be seen in the rain."],
+      "details": { "Size": "Medium", "Back length": "15.5 inches", "Material": "Polyester" }
+    },
+    {
+      "meetsNeed": null, "title": "Harbor Hound Four-Leg Rain Suit for Dogs, Medium", "brand": "Harbor Hound", "price": 29.9, "rating": 4.2, "ratingCount": 1080,
+      "features": ["Covers all four legs.", "Elastic cuffs.", "Keeps mud off the car seats."],
+      "description": ["A clean dog after every walk."],
+      "details": { "Size": "Medium", "Back length": "16 inches", "Material": "Polyester" }
+    }
+  ]
+}

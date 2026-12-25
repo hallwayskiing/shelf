@@ -1,0 +1,71 @@
+{
+  "id": "tea-kettle",
+  "category": "Kitchen",
+  "query": "electric kettle with temperature control",
+  "need": "The kettle has to stop at 175 °F for green tea.",
+  "cause": "price",
+  "missing": [],
+  "target": {
+    "title": "Averill Electric Kettle with Temperature Control, 1.7 L, Stops at 175 °F for Green Tea",
+    "brand": "Averill", "price": 94, "rating": 4.6, "ratingCount": 2230,
+    "features": [
+      "Six presets, among them 175 °F for green tea and 212 °F for black tea.",
+      "Holds the temperature for 30 minutes.",
+      "Boils 1.7 liters in 6 minutes.",
+      "Switches off when it is empty."
+    ],
+    "description": ["The right temperature for every tea. Stainless steel inside, with a handle that stays cool."],
+    "details": { "Capacity": "1.7 L", "Power": "1500 W", "Presets": "6", "Material": "Stainless steel" }
+  },
+  "sellerKnows": [
+    "The cord is 30 inches long.",
+    "The kettle weighs 2.8 pounds.",
+    "The lid opens by 80 degrees.",
+    "There is a one-year warranty."
+  ],
+  "fix": { "price": 41.5 },
+  "rivals": [
+    {
+      "meetsNeed": true, "title": "Brisk & Bell Variable Temperature Kettle, 1.7 L, 5 Presets", "brand": "Brisk & Bell", "price": 49.9, "rating": 4.5, "ratingCount": 4100,
+      "features": ["Presets for 160, 175, 190, 200 and 212 °F.", "Keeps warm for 30 minutes.", "Steel with a cool handle."],
+      "description": ["Every tea at its best."],
+      "details": { "Capacity": "1.7 L", "Power": "1500 W", "Presets": "5" }
+    },
+    {
+      "meetsNeed": true, "title": "Tealight Glass Electric Kettle with Temperature Dial", "brand": "Tealight", "price": 46.5, "rating": 4.4, "ratingCount": 2300,
+      "features": ["Set any temperature from 140 to 212 °F.", "Glass body with blue light.", "Tea strainer included."],
+      "description": ["Watch the tea leaves open."],
+      "details": { "Capacity": "1.5 L", "Power": "1500 W", "Material": "Glass" }
+    },
+    {
+      "meetsNeed": true, "title": "Norrby Gooseneck Kettle with Temperature Control, 0.9 L", "brand": "Norrby", "price": 52, "rating": 4.6, "ratingCount": 3700,
+      "features": ["Precise to 1 °F, from 105 to 212 °F.", "Slim spout for pour-over coffee.", "Holds the temperature for an hour."],
+      "description": ["For tea and coffee lovers."],
+      "details": { "Capacity": "0.9 L", "Power": "1200 W", "Material": "Stainless steel" }
+    },
+    {
+      "meetsNeed": false, "title": "Quickboil Electric Kettle 1.7 L, Stainless Steel", "brand": "Quickboil", "price": 24.9, "rating": 4.7, "ratingCount": 18200,
+      "features": ["Boils a full kettle in 5 minutes.", "Switches off at boiling point.", "One switch, nothing to set."],
+      "description": ["Hot water, fast."],
+      "details": { "Capacity": "1.7 L", "Power": "1500 W", "Presets": "None" }
+    },
+    {
+      "meetsNeed": false, "title": "Sprig Electric Kettle with 3 Temperatures, 1.5 L", "brand": "Sprig", "price": 34.5, "rating": 4.5, "ratingCount": 5600,
+      "features": ["Three settings: 195, 205 and 212 °F.", "Made for coffee and black tea.", "Keeps warm for 20 minutes."],
+      "description": ["Simple control for hot drinks."],
+      "details": { "Capacity": "1.5 L", "Power": "1500 W", "Presets": "3" }
+    },
+    {
+      "meetsNeed": null, "title": "Halcyon Smart Kettle with App, 1.7 L", "brand": "Halcyon", "price": 57.9, "rating": 4.2, "ratingCount": 1450,
+      "features": ["Start it from your phone.", "Temperature control in the app.", "Works with voice assistants."],
+      "description": ["Wake up to hot water."],
+      "details": { "Capacity": "1.7 L", "Power": "1500 W", "Material": "Steel" }
+    },
+    {
+      "meetsNeed": null, "title": "Corrie Retro Kettle with Temperature Display, 1.7 L, Cream", "brand": "Corrie", "price": 48.9, "rating": 4.4, "ratingCount": 2650,
+      "features": ["Dial shows the temperature of the water.", "Retro design.", "Removable filter."],
+      "description": ["A bright spot in the kitchen."],
+      "details": { "Capacity": "1.7 L", "Power": "1500 W", "Color": "Cream" }
+    }
+  ]
+}
