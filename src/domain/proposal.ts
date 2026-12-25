@@ -28,3 +28,6 @@ export type Proposal = Metered & { problems: Problem[]; answers: { question: str
 
 /** Facts that the page did not state before. */
 export const confirmedIn = ({ answers }: Proposal): string[] => answers.flatMap(({ answer }) => answer ?? []);
+
+/** What the agents left behind for one product, so that other buyers can shop with it later. */
+export type FinishedPage = { scenario: string; page: Listing; isRewritten: boolean };

@@ -102,13 +102,14 @@ npm run loop
 | `npm run loop` | Flawed pages, pages of the agents and pages repaired by hand | |
 | `npm run pilot` | How buyers react to price and to missing information | yes |
 | `npm run recover` | Can the agents bring back what real pages have lost? `--gaps-only` runs just the gap finder | yes |
+| `npm run second-buyer` | Another buyer model shops with the pages that `recover` left behind. `--from` names its run folder | yes |
 | `npm run headroom` | Handwritten titles against the original ones | yes |
 | `npm run exam` | Fact check on constructed statements. `--final` uses the questions that prompts were not tuned on | yes |
 | `npm run calibrate` | A/A experiments, always with fake buyers | yes |
 
 ### With real models
 
-Copy `.env.example` to `.env`, add a Gemini API key and set a spending cap in USD:
+Copy `.env.example` to `.env`, add a Gemini API key and set a spending cap in USD. The second buyer uses `--models deepseek` and a DeepSeek key instead.
 
 ```bash
 npm run loop -- --models gemini --budget 2
@@ -136,7 +137,7 @@ src/app/        experiments, analysis and reports
 src/agents/     buyer and simulated merchant; seller/ has diagnosis, rewriting and fact check
 src/shop/       the simulated shop: what buyers see and which tools they have
 src/domain/     pure logic: scenarios, page versions, facts, statistics
-src/adapters/   Gemini, fake models, SQLite, data files
+src/adapters/   Gemini, DeepSeek, fake models, SQLite, data files
 src/ports.ts    the interfaces between them
 handmade/       the 12 handmade scenes
 scripts/        data preparation (Python and DuckDB) and the lists of reviewed products

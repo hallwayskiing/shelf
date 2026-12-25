@@ -1,7 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { FakeChatModel } from '../src/adapters/fake/chat-model.ts';
 import { FakeJudge } from '../src/adapters/fake/judge.ts';
-import { FakePredictor } from '../src/adapters/fake/predictor.ts';
 import { FakeSellerModel } from '../src/adapters/fake/seller-model.ts';
 import { AgentBuyer } from '../src/agents/buyer.ts';
 import { SimulatedMerchant } from '../src/agents/merchant.ts';
@@ -30,7 +29,7 @@ const always = (answer: NeedAnswer): GapFinder => ({ id: answer, read: async () 
 const readWith = (gapFinder: GapFinder) => readForGaps(gaps, { memory: new Memory(forgetful), gapFinder, concurrency: 4 });
 const team = new Team(seller, new FakeJudge(), new SimulatedMerchant(seller, knowledgeOfSellers(catalog)));
 const recoverAll = async (gapFinder: GapFinder, improver: Improver = team) => recover((await readWith(gapFinder)).results, { watched: 1, seed: 1 }, {
-  catalog, buyer: new AgentBuyer(new FakeChatModel()), predictor: new FakePredictor(), auditor: new Verifier(seller), journal: forgetful, concurrency: 4, improver,
+  catalog, buyer: new AgentBuyer(new FakeChatModel()), auditor: new Verifier(seller), journal: forgetful, concurrency: 4, improver,
 });
 const facts = { models: ['m'], simulated: true, planned: gaps.length, watched: 1, spentUsd: 0 };
 

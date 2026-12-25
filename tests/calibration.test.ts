@@ -1,5 +1,4 @@
 import { expect, test } from 'vitest';
-import { FakePredictor } from '../src/adapters/fake/predictor.ts';
 import { calibrate } from '../src/app/calibration.ts';
 import { NOTHING_SPENT } from '../src/domain/metering.ts';
 import { seeded } from '../src/domain/random.ts';
@@ -12,7 +11,7 @@ const plan = { experiments: 60, scenarios: 40, seed: 1 };
 const buyerWho = (buys: (s: Scenario) => boolean): Buyer => ({
   id: 'b', shop: async (s) => ({ ...NOTHING_SPENT, turns: 1, steps: [], bought: buys(s) ? s.target : null }),
 });
-const calibrateWith = (buyer: Buyer) => calibrate(catalog, plan, { buyer, predictor: new FakePredictor(), concurrency: 1 });
+const calibrateWith = (buyer: Buyer) => calibrate(catalog, plan, { buyer, concurrency: 1 });
 
 test('customers who choose by chance rarely look like a difference', async () => {
   const { falsePositives, averageDifference } = await calibrateWith(buyerWho((s) => seeded('coin', s.id)() < 0.4));

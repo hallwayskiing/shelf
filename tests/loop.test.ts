@@ -4,7 +4,6 @@ import { loadScenes } from '../src/adapters/data-files.ts';
 import { FakeChatModel } from '../src/adapters/fake/chat-model.ts';
 import { FakeGapFinder } from '../src/adapters/fake/gap-finder.ts';
 import { FakeJudge } from '../src/adapters/fake/judge.ts';
-import { FakePredictor } from '../src/adapters/fake/predictor.ts';
 import { FakeSellerModel } from '../src/adapters/fake/seller-model.ts';
 import { AgentBuyer } from '../src/agents/buyer.ts';
 import { SimulatedMerchant } from '../src/agents/merchant.ts';
@@ -62,7 +61,7 @@ describe('the loop', () => {
   };
   const problem: Problem = { cause: 'unstated', problem: 'p', evidence: 'e', missing: 'whether it ticks', question: 'Does it tick?', remedy: 'r' };
   const run = (scene: Scene, model: ChatModel, merchantModel: ChatModel) => runLoop([scene], plan, {
-    buyer: lightSleeper, predictor: new FakePredictor(), gapFinder: new FakeGapFinder(), improver: new Team(model, new FakeJudge(), new SimulatedMerchant(merchantModel, knowledgeOf([scene]))),
+    buyer: lightSleeper, gapFinder: new FakeGapFinder(), improver: new Team(model, new FakeJudge(), new SimulatedMerchant(merchantModel, knowledgeOf([scene]))),
     auditor: new Verifier(model), journal: forgetful, concurrency: 1,
   });
   const writer = answering({ report_problems: { problems: [problem] }, submit_draft: { title: clock.target.title, features: [clock.sellerKnows[0]], description: [] }, give_verdicts: { verdicts: [] } });
@@ -93,7 +92,7 @@ describe('the loop', () => {
     const gaps = await examineGaps(scenes, { ...setup, memory: new Memory(forgetful) });
     expect(gaps.results).toHaveLength(scenes.length * 8);
     const results = await runLoop(scenes, plan, {
-      ...setup, buyer: new AgentBuyer(new FakeChatModel()), predictor: new FakePredictor(), auditor: new Verifier(seller), journal: forgetful,
+      ...setup, buyer: new AgentBuyer(new FakeChatModel()), auditor: new Verifier(seller), journal: forgetful,
       improver: new Team(seller, new FakeJudge(), new SimulatedMerchant(seller, knowledgeOf(scenes))),
     });
     expect(results.failures).toEqual([]);

@@ -31,7 +31,7 @@ function verdicts(price: ComparisonResult | undefined, attribute: ComparisonResu
 export function renderPilotReport({ observations, failures, stopped }: TrialResults, facts: RunFacts): string {
   const results = new Map(COMPARISONS.map((c) => [c, compare(c, observations)]));
   const costs = unitCosts(observations);
-  const listPrice = observations.reduce((sum, o) => sum + o.trip.usd + o.prediction.usd, 0);
+  const listPrice = observations.reduce((sum, o) => sum + o.trip.usd + (o.prediction?.usd ?? 0), 0);
   const categories = Object.entries(Object.groupBy(observations, (o) => o.scenario.category)).toSorted();
 
   const sections = [

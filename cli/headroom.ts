@@ -12,10 +12,10 @@ const customers = positive('customers', args.customers);
 const concurrency = positive('concurrency', args.concurrency);
 
 const catalog = openCatalog();
-const { buyer, predictor, journal, simulated, spentUsd, save, close } = startRun('headroom', args);
+const { buyer, journal, simulated, spentUsd, save, close } = startRun('headroom', args);
 const titles = loadTitles(join(ROOT, 'scripts/handwritten_titles.tsv'));
 const trials = planHeadroom(catalog, titles, { customers, seed: Number(args.seed) });
-const results = await runTrials(trials, { buyer, predictor, journal, concurrency });
+const results = await runTrials(trials, { buyer, journal, concurrency });
 const report = renderHeadroomReport(results, { buyer: buyer.id, simulated, planned: trials.length, spentUsd: spentUsd() });
 close();
 

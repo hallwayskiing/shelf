@@ -13,8 +13,8 @@ const { values: args } = parseArgs({
 const [experiments, scenarios] = [positive('experiments', args.experiments), positive('scenarios', args.scenarios)];
 
 const catalog = openCatalog();
-const { buyer, predictor, simulated, save, close } = startRun('calibration', { models: 'fake', budget: '0' });
-const { falsePositives: f, averageDifference } = await calibrate(catalog, { experiments, scenarios, seed: Number(args.seed) }, { buyer, predictor, concurrency: 1 });
+const { buyer, simulated, save, close } = startRun('calibration', { models: 'fake', budget: '0' });
+const { falsePositives: f, averageDifference } = await calibrate(catalog, { experiments, scenarios, seed: Number(args.seed) }, { buyer, concurrency: 1 });
 close();
 
 const report = pageOf([

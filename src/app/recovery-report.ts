@@ -2,7 +2,7 @@
 import { compare, type Comparison } from './analysis.ts';
 import { percent, points, table, usd } from './markdown.ts';
 import type { Outcome } from './pool.ts';
-import { isGivenAway, RECOVERED, RESTORED, STEPS, type Reading, type Recovery, type RecoveryResults } from './recovery.ts';
+import { isGivenAway, isRewritten, RECOVERED, RESTORED, STEPS, type Reading, type Recovery, type RecoveryResults } from './recovery.ts';
 import { atLeast, atMost, countOf, describeProposal, effectTable, failureSections, funnelTable, incompleteNote, pageOf, simulatedNote, verdict } from './report-parts.ts';
 
 /** share: of the lift that the original pages reach. */
@@ -58,7 +58,7 @@ export function renderRecoveryReport(readings: Outcome<unknown, Reading>, result
       `Differences are in percentage points with 95% intervals. The agents saw ${facts.watched} visits per page; the customer of the pilot then shopped with each page. Pages that the agents left alone count as well. The number of independent clusters is in brackets.`,
       effectTable([byAgents, whole]),
       'The first comparison again, by whether the agents rewrote the page:',
-      split(RECOVERED, ['Rewritten', 'Left alone'], (r) => (r.repair?.proposal?.drafts.length ?? 0) > 0),
+      split(RECOVERED, ['Rewritten', 'Left alone'], isRewritten),
       'The first comparison again, by whether the title shows that a word was deleted:',
       split(RECOVERED, ['Title gives it away', 'All others'], isGivenAway),
       'The second comparison again, by what the gap finder said. If it is any good, the deletion matters most where it saw a gap:',

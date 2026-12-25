@@ -3,7 +3,7 @@
 import type { Catalog } from '../domain/catalog.ts';
 import { proportion } from '../domain/estimate.ts';
 import { customersFor } from '../domain/scenario.ts';
-import type { Buyer, Journal, Predictor } from '../ports.ts';
+import type { Buyer, Journal } from '../ports.ts';
 import { compare, type Comparison } from './analysis.ts';
 import { pilotScenarios } from './pilot.ts';
 import { runTrials, type Trial } from './trials.ts';
@@ -12,7 +12,7 @@ const SAME_PAGE: Comparison = { name: 'Same page twice', before: 'group-a', afte
 
 export type Calibration = { experiments: number; falsePositives: ReturnType<typeof proportion>; averageDifference: number };
 type Plan = { experiments: number; scenarios: number; seed: number };
-type Setup = { buyer: Buyer; predictor: Predictor; concurrency: number };
+type Setup = { buyer: Buyer; concurrency: number };
 
 /** Nothing is worth remembering, because no customer comes twice. */
 const FORGETFUL: Journal = { find: () => undefined, save: () => {} };

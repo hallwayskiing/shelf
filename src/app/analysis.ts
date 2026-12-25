@@ -21,7 +21,7 @@ const boughtTarget = (o: Observation) => Number(o.trip.bought === o.scenario.tar
 export function unitCosts(observations: readonly Observation[]): UnitCosts {
   return {
     tripUsd: mean(observations.map((o) => o.trip.usd)),
-    predictionUsd: mean(observations.map((o) => o.prediction.usd)),
+    predictionUsd: mean(observations.flatMap((o) => o.prediction?.usd ?? [])),
     turns: mean(observations.map((o) => o.trip.turns)),
   };
 }
@@ -50,14 +50,9 @@ export function compare(comparison: Comparison, observations: readonly Observati
   });
   if (new Set(pairs.map((p) => p.after.scenario.cluster)).size < 2) return undefined;
 
-  const chanceOfTarget = (o: Observation) => o.prediction.chances[o.scenario.target] ?? 0;
-  const rows: Measured[] = pairs.map((p) => ({
-    difference: boughtTarget(p.after) - boughtTarget(p.before),
-    predicted: chanceOfTarget(p.after) - chanceOfTarget(p.before),
-    cluster: p.after.scenario.cluster,
-  }));
+  const rows = pairs.map((p) => ({ difference: boughtTarget(p.after) - boughtTarget(p.before), cluster: p.after.scenario.cluster }));
   const { tripUsd, predictionUsd } = unitCosts(pairs.flatMap((p) => [p.before, p.after]));
-  const found = correlation(rows);
+  const found = correlation(withPredictions(pairs, rows));
   return {
     ...comparison,
     effect: pairedEffect(rows),
@@ -66,4 +61,13 @@ export function compare(comparison: Comparison, observations: readonly Observati
     correlation: found,
     costRatio: found && costRatio(found.rho, predictionUsd, tripUsd),
   };
+}
+
+/** Leaves out pairs without predictions. */
+function withPredictions(pairs: readonly { before: Observation; after: Observation }[], rows: readonly Omit<Measured, 'predicted'>[]): Measured[] {
+  const chanceOfTarget = ({ prediction, scenario }: Observation) => prediction && (prediction.chances[scenario.target] ?? 0);
+  return rows.flatMap((row, i) => {
+    const [before, after] = [chanceOfTarget(pairs[i]!.before), chanceOfTarget(pairs[i]!.after)];
+    return before === undefined || after === undefined ? [] : [{ ...row, predicted: after - before }];
+  });
 }

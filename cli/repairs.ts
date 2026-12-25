@@ -11,10 +11,10 @@ const { values: args } = parseArgs({ options: { ...COMMON_OPTIONS, customers: { 
 const customers = positive('customers', args.customers);
 const concurrency = positive('concurrency', args.concurrency);
 
-const { buyer, predictor, journal, simulated, spentUsd, save, close } = startRun('handmade', args);
+const { buyer, journal, simulated, spentUsd, save, close } = startRun('handmade', args);
 const scenes = loadScenes(join(ROOT, 'handmade'));
 const trials = planRepairs(scenes, { customers, seed: Number(args.seed) });
-const results = await runTrials(trials, { buyer, predictor, journal, concurrency });
+const results = await runTrials(trials, { buyer, journal, concurrency });
 const report = renderRepairsReport(scenes, results, { buyer: buyer.id, simulated, planned: trials.length, spentUsd: spentUsd() });
 close();
 

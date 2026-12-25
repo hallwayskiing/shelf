@@ -4,11 +4,11 @@ import type { Verifier } from '../agents/seller/verifier.ts';
 import { toListing, type Case, type Catalog, type Listing } from '../domain/catalog.ts';
 import { FactSheet } from '../domain/facts.ts';
 import type { NeedAnswer } from '../domain/need.ts';
-import { confirmedIn } from '../domain/proposal.ts';
+import { confirmedIn, type FinishedPage } from '../domain/proposal.ts';
 import { customersFor, targetOf, withTarget, type Scenario } from '../domain/scenario.ts';
 import { original, withoutAttribute } from '../domain/variants.ts';
 import { leavesGap, wordsOf } from '../domain/words.ts';
-import type { GapFinder, Improver, Journal, Predictor } from '../ports.ts';
+import type { GapFinder, Improver, Journal } from '../ports.ts';
 import type { Comparison } from './analysis.ts';
 import { BY_AGENTS, repairPage, type PageRepair, type Shop } from './page-repair.ts';
 import { Memory } from './memory.ts';
@@ -26,6 +26,11 @@ export type Reading = Gap & { withGap: NeedAnswer; withoutGap: NeedAnswer; usd: 
 /** repair: undefined if the gap finder saw no gap, so that the page was left alone. */
 export type Recovery = Reading & { repair: PageRepair | undefined };
 export type RecoveryResults = TrialResults & { recoveries: Recovery[] };
+
+export const finishedPages = (recoveries: readonly Recovery[]): FinishedPage[] =>
+  recoveries.map((r) => ({ scenario: r.scenario.id, page: r.repair?.page ?? r.page, isRewritten: isRewritten(r) }));
+
+export const isRewritten = ({ repair }: Recovery): boolean => (repair?.proposal?.drafts.length ?? 0) > 0;
 
 export function planGaps(catalog: Catalog, plan: { scenarios?: number | undefined; seed: number }): Gap[] {
   return pilotScenarios(catalog, plan).flatMap(({ case: c, scenario }) => {
@@ -54,10 +59,10 @@ export function readForGaps(gaps: readonly Gap[], { memory, gapFinder, concurren
   });
 }
 
-type Setup = Omit<Shop, 'memory'> & { predictor: Predictor; catalog: Catalog; improver: Improver; auditor: Verifier; journal: Journal; concurrency: number };
+type Setup = Omit<Shop, 'memory'> & { catalog: Catalog; improver: Improver; auditor: Verifier; journal: Journal; concurrency: number };
 
-export async function recover(readings: readonly Reading[], { watched, seed }: { watched: number; seed: number }, { catalog, improver, auditor, journal, concurrency, ...models }: Setup): Promise<RecoveryResults> {
-  const shop: Shop = { memory: new Memory(journal), buyer: models.buyer };
+export async function recover(readings: readonly Reading[], { watched, seed }: { watched: number; seed: number }, { catalog, improver, auditor, journal, concurrency, buyer }: Setup): Promise<RecoveryResults> {
+  const shop: Shop = { memory: new Memory(journal), buyer };
   const repaired = await runAll(readings, concurrency, async (reading): Promise<Recovery> => {
     if (reading.withGap !== 'unstated') return { ...reading, repair: undefined };
     const customers = customersFor(reading.case, catalog, reading.scenario.cluster, { group: 'watched', count: watched, seed });
@@ -66,17 +71,20 @@ export async function recover(readings: readonly Reading[], { watched, seed }: {
   });
 
   // The customers of the pilot, whose trips with the first and the last of these pages are already paid.
-  const trials = repaired.results.flatMap(({ scenario, page, repair }): Trial[] => [
-    { scenario, variant: RECOVERED.before, shelf: withTarget(scenario, page) },
-    { scenario, variant: RECOVERED.after, shelf: withTarget(scenario, repair?.page ?? page) },
-    { scenario, variant: RESTORED.after, shelf: scenario.listings },
-  ]);
-  const compared = await runTrials(trials, { ...models, journal, concurrency });
+  const trials = repaired.results.flatMap((r) => trialsWith(r, r.repair?.page ?? r.page));
+  const compared = await runTrials(trials, { buyer, journal, concurrency });
 
   const failures = [...repaired.failures.map(({ item, message }) => ({ scenario: item.scenario.id, variant: 'repairing', message })), ...compared.failures];
   const stopped = repaired.stopped ?? compared.stopped;
   return { recoveries: repaired.results, observations: compared.observations, failures, ...(stopped ? { stopped } : {}) };
 }
+
+/** The same customer in front of the page with the gap, the page of the agents and the original. */
+export const trialsWith = ({ scenario, page }: Gap, byAgents: Listing): Trial[] => [
+  { scenario, variant: RECOVERED.before, shelf: withTarget(scenario, page) },
+  { scenario, variant: RECOVERED.after, shelf: withTarget(scenario, byAgents) },
+  { scenario, variant: RESTORED.after, shelf: scenario.listings },
+];
 
 /** The deletion left something like "6, & Labels" in the title of a page that the agents got, which may give the gap away. */
 export const isGivenAway = ({ scenario, attribute, withGap }: Recovery): boolean => withGap === 'unstated' && leavesGap(targetOf(scenario).title, attribute);

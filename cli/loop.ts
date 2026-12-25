@@ -20,10 +20,10 @@ const customers = positive('customers', args.customers);
 const concurrency = positive('concurrency', args.concurrency);
 const scenes = loadScenes(join(ROOT, 'handmade')).slice(0, args.scenes === undefined ? undefined : positive('scenes', args.scenes));
 
-const { buyer, predictor, seller, judge, gapFinder, journal, simulated, spentUsd, save, close } = startRun('handmade', args);
+const { buyer, seller, judge, gapFinder, journal, simulated, spentUsd, save, close } = startRun('handmade', args);
 const improver = new Team(seller, judge, new SimulatedMerchant(seller, knowledgeOf(scenes)));
 const gaps = await examineGaps(scenes, { memory: new Memory(journal), gapFinder, concurrency });
-const results = await runLoop(scenes, { watched, customers, seed: Number(args.seed) }, { buyer, predictor, gapFinder, improver, auditor: new Verifier(seller), journal, concurrency });
+const results = await runLoop(scenes, { watched, customers, seed: Number(args.seed) }, { buyer, gapFinder, improver, auditor: new Verifier(seller), journal, concurrency });
 const report = renderLoopReport(results, gaps, {
   models: [buyer.id, improver.id, gapFinder.id], simulated, scenes: scenes.length, watched, customers, spentUsd: spentUsd(),
 });

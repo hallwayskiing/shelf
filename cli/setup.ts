@@ -3,6 +3,8 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { ParseArgsOptionsConfig } from 'node:util';
 import { loadCatalog } from '../src/adapters/data-files.ts';
+import { DeepSeekChatModel } from '../src/adapters/deepseek/chat-model.ts';
+import { openDeepSeek } from '../src/adapters/deepseek/client.ts';
 import { FakeChatModel } from '../src/adapters/fake/chat-model.ts';
 import { FakeGapFinder } from '../src/adapters/fake/gap-finder.ts';
 import { FakeJudge } from '../src/adapters/fake/judge.ts';
@@ -22,6 +24,9 @@ export const ROOT = join(import.meta.dirname, '..');
 /** Sellers write several drafts in one answer. */
 const SELLER_MAX_OUTPUT = 12_000;
 
+/** Of the paid pilot. Later runs use the same products, so that its trips count for them too. */
+export const PILOT_SCENARIOS = '175';
+
 export const COMMON_OPTIONS = {
   models: { type: 'string', default: 'fake' },
   budget: { type: 'string', default: '0' },
@@ -39,15 +44,25 @@ export function positive(name: string, text: string): number {
 
 type Models = { buyer: Buyer; predictor: Predictor; seller: ChatModel; judge: Judge; gapFinder: GapFinder };
 
+/** The one role that a model from another provider can take. */
+export function connectBuyer(models: string, cap: SpendCap): Buyer {
+  switch (models) {
+    case 'fake': return new AgentBuyer(new FakeChatModel());
+    case 'gemini': return new AgentBuyer(new GeminiChatModel(openGemini().models, 'gemini-3.8-flash', cap));
+    case 'deepseek': return new AgentBuyer(new DeepSeekChatModel(openDeepSeek(), cap));
+    default: throw new Error(`--models must be fake, gemini or deepseek, not ${models}`);
+  }
+}
+
 function connect(models: string, cap: SpendCap): Models {
   switch (models) {
     case 'fake':
-      return { buyer: new AgentBuyer(new FakeChatModel()), predictor: new FakePredictor(), seller: new FakeSellerModel(), judge: new FakeJudge(), gapFinder: new FakeGapFinder() };
+      return { buyer: connectBuyer(models, cap), predictor: new FakePredictor(), seller: new FakeSellerModel(), judge: new FakeJudge(), gapFinder: new FakeGapFinder() };
     case 'gemini': {
       const { models: chat } = openGemini();
       const { decisions } = openGemini('v1beta');
       return {
-        buyer: new AgentBuyer(new GeminiChatModel(chat, 'gemini-3.8-flash', cap)),
+        buyer: connectBuyer(models, cap),
         predictor: new DecisionsPredictor(decisions, 'gemini-decision-2', cap),
         seller: new GeminiChatModel(chat, 'gemini-3.8-flash', cap, SELLER_MAX_OUTPUT),
         judge: new DecisionsJudge(decisions, 'gemini-decision-2', cap),
@@ -67,7 +82,7 @@ export function openCatalog(): Catalog {
 }
 
 /** command: names the run folder unless --run does. */
-export function startRun(command: string, args: CommonArgs) {
+export function openRun(command: string, args: CommonArgs) {
   const budgetUsd = Number(args.budget);
   if (!(budgetUsd >= 0)) throw new Error('--budget must be an amount in USD');
   if (args.models !== 'fake' && budgetUsd === 0) throw new Error('Paid models need --budget, in USD for the whole run');
@@ -77,11 +92,17 @@ export function startRun(command: string, args: CommonArgs) {
   const db = openRunFile(join(dir, 'run.sqlite'));
   const cap = new SqliteSpendCap(db, budgetUsd);
   return {
-    ...connect(args.models, cap),
+    cap,
     journal: new SqliteJournal(db),
     simulated: args.models === 'fake',
     spentUsd: () => cap.spentUsd(),
     save: (file: string, content: string) => writeFileSync(join(dir, file), content),
     close: () => db.close(),
   };
+}
+
+/** A run in which one provider plays every role. */
+export function startRun(command: string, args: CommonArgs) {
+  const { cap, ...run } = openRun(command, args);
+  return { ...run, ...connect(args.models, cap) };
 }

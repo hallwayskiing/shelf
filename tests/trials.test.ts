@@ -9,7 +9,7 @@ import { runAll } from '../src/app/pool.ts';
 import { runTrials } from '../src/app/trials.ts';
 import { NOTHING_SPENT, type Metered } from '../src/domain/metering.ts';
 import type { Trip } from '../src/domain/trip.ts';
-import { BudgetExceeded, type Buyer, type Predictor } from '../src/ports.ts';
+import { BudgetExceeded, type Buyer } from '../src/ports.ts';
 import { makeCatalog } from './support/shop.ts';
 
 let dir: string;
@@ -18,7 +18,6 @@ afterEach(() => rmSync(dir, { recursive: true }));
 const open = () => openRunFile(join(dir, 'run.sqlite'));
 
 const costing = (usd: number): Metered => ({ ...NOTHING_SPENT, usd });
-const predictor: Predictor = { id: 'p', predict: async () => ({ ...NOTHING_SPENT, chances: {} }) };
 const trials = planPilot(makeCatalog(10), { scenarios: 10, seed: 1 });
 
 function buyer(id: string, shop: () => Promise<Trip> = async () => ({ ...NOTHING_SPENT, bought: null, steps: [], turns: 1 })) {
@@ -30,15 +29,15 @@ function buyer(id: string, shop: () => Promise<Trip> = async () => ({ ...NOTHING
 describe('a run', () => {
   test('does not repeat finished trials after a restart', async () => {
     const first = buyer('b');
-    const partial = await runTrials(trials.slice(0, 12), { ...first, predictor, journal: new SqliteJournal(open()), concurrency: 4 });
+    const partial = await runTrials(trials.slice(0, 12), { ...first, journal: new SqliteJournal(open()), concurrency: 4 });
     const second = buyer('b');
-    const full = await runTrials(trials, { ...second, predictor, journal: new SqliteJournal(open()), concurrency: 4 });
+    const full = await runTrials(trials, { ...second, journal: new SqliteJournal(open()), concurrency: 4 });
     expect([partial.observations.length, first.counted.trips]).toEqual([12, 12]);
     expect([full.observations.length, second.counted.trips]).toEqual([trials.length, trials.length - 12]);
   });
 
   test('does not reuse the trials of another buyer', async () => {
-    const setup = { predictor, journal: new SqliteJournal(open()), concurrency: 4 };
+    const setup = { journal: new SqliteJournal(open()), concurrency: 4 };
     await runTrials(trials, { ...buyer('b1'), ...setup });
     const other = buyer('b2');
     await runTrials(trials, { ...other, ...setup });
@@ -49,7 +48,7 @@ describe('a run', () => {
     const db = open();
     const cap = new SqliteSpendCap(db, 1);
     const paid = buyer('b', async () => ({ ...(await cap.run('trip', 0.2, async () => costing(0.1))), bought: null, steps: [], turns: 1 }));
-    const results = await runTrials(trials, { ...paid, predictor, journal: new SqliteJournal(db), concurrency: 3 });
+    const results = await runTrials(trials, { ...paid, journal: new SqliteJournal(db), concurrency: 3 });
     expect(results.stopped).toContain('$1.00');
     expect(results.failures).toEqual([]);
     expect(results.observations.length).toBeGreaterThanOrEqual(6);
@@ -58,7 +57,7 @@ describe('a run', () => {
 
   test('records failures and gives up after ten', async () => {
     const broken = buyer('b', () => Promise.reject(new Error('down')));
-    const results = await runTrials(trials, { ...broken, predictor, journal: new SqliteJournal(open()), concurrency: 1 });
+    const results = await runTrials(trials, { ...broken, journal: new SqliteJournal(open()), concurrency: 1 });
     expect(results.failures).toHaveLength(10);
     expect(results.stopped).toBe('10 trials failed');
   });

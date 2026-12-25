@@ -1,5 +1,4 @@
 import { expect, test } from 'vitest';
-import { FakePredictor } from '../src/adapters/fake/predictor.ts';
 import { renderHeadroomReport } from '../src/app/headroom-report.ts';
 import { HEADROOM, planHeadroom } from '../src/app/headroom.ts';
 import { runTrials } from '../src/app/trials.ts';
@@ -32,7 +31,7 @@ test('passes only if customers clearly choose the item more often', async () => 
       id: 'b',
       shop: async (s, shelf) => ({ ...NOTHING_SPENT, turns: 1, steps: [], bought: shelf.find((l) => l.id === s.target && liked.test(l.title))?.id ?? null }),
     };
-    const results = await runTrials(trials, { buyer, predictor: new FakePredictor(), journal: { find: () => undefined, save: () => {} }, concurrency: 2 });
+    const results = await runTrials(trials, { buyer, journal: { find: () => undefined, save: () => {} }, concurrency: 2 });
     return renderHeadroomReport(results, { buyer: buyer.id, simulated: false, planned: trials.length, spentUsd: 0 });
   };
   expect(await reportFor(/Lime/)).toMatch(/interval above 0.*pass/);

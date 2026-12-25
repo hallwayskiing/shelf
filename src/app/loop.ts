@@ -5,7 +5,7 @@ import { catalogOf, type Scene } from '../domain/handmade.ts';
 import type { NeedAnswer } from '../domain/need.ts';
 import { confirmedIn } from '../domain/proposal.ts';
 import { customersFor, targetOf, withTarget } from '../domain/scenario.ts';
-import type { GapFinder, Improver, Journal, Predictor } from '../ports.ts';
+import type { GapFinder, Improver, Journal } from '../ports.ts';
 import type { Comparison } from './analysis.ts';
 import { BY_AGENTS, repairPage, type PageRepair, type Shop } from './page-repair.ts';
 import { Memory } from './memory.ts';
@@ -24,10 +24,10 @@ export type Repair = PageRepair & {
 export type LoopResults = TrialResults & { repairs: Repair[] };
 
 type Plan = { watched: number; customers: number; seed: number };
-type Setup = Omit<Shop, 'memory'> & { predictor: Predictor; gapFinder: GapFinder; improver: Improver; auditor: Verifier; journal: Journal; concurrency: number };
+type Setup = Omit<Shop, 'memory'> & { gapFinder: GapFinder; improver: Improver; auditor: Verifier; journal: Journal; concurrency: number };
 
-export async function runLoop(scenes: readonly Scene[], { watched, customers, seed }: Plan, { gapFinder, improver, auditor, journal, concurrency, ...models }: Setup): Promise<LoopResults> {
-  const shop: Shop = { memory: new Memory(journal), buyer: models.buyer };
+export async function runLoop(scenes: readonly Scene[], { watched, customers, seed }: Plan, { gapFinder, improver, auditor, journal, concurrency, buyer }: Setup): Promise<LoopResults> {
+  const shop: Shop = { memory: new Memory(journal), buyer };
   const catalog = catalogOf(scenes);
 
   const repaired = await runAll(scenes.map((scene, i) => ({ scene, case: catalog.cases[i]! })), concurrency, async ({ scene, case: c }): Promise<Repair> => {
@@ -44,7 +44,7 @@ export async function runLoop(scenes: readonly Scene[], { watched, customers, se
     trial.variant === FLAWED
       ? [trial, { ...trial, variant: BY_AGENTS, shelf: withTarget(trial.scenario, pages.get(targetOf(trial.scenario).id)!) }]
       : [trial]);
-  const compared = await runTrials(trials, { ...models, journal, concurrency });
+  const compared = await runTrials(trials, { buyer, journal, concurrency });
 
   const failures = [...repaired.failures.map(({ item, message }) => ({ scenario: item.scene.id, variant: 'repairing', message })), ...compared.failures];
   const stopped = repaired.stopped ?? compared.stopped;

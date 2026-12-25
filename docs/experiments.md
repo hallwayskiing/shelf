@@ -11,6 +11,7 @@ Differences are in percentage points, with 95% intervals in brackets. All pass m
 | [Checking the handmade scenes](#checking-the-handmade-scenes) | Passed. Repaired pages are chosen clearly more often |
 | [The loop on handmade scenes](#the-loop-on-handmade-scenes) | All six rules passed, three of them narrowly |
 | [The loop on real products](#the-loop-on-real-products) | The choice rate rose significantly. Three of five rules passed |
+| [A second buyer model](#a-second-buyer-model) | Not run yet |
 | [Fact check](#fact-check) | Passed |
 | [A/A experiments](#aa-experiments) | Passed. The first batch did not, more were added, and all count |
 | [What did not work out](#what-did-not-work-out) | No workable way was found to set questions for the diagnosis |
@@ -129,6 +130,24 @@ The run cost another $1.71. All 175 products finished, and it was run once. The 
 - In 12 products the title shows that a word was deleted, which may give the gap away. Without them the lift is still +4.3 [+1.1, +7.5].
 
 Limits: the gaps were made by a program, and the original pages had the information all along. There is only one buyer model, and every version was run once. Unsupported statements were counted by the same verification agent, without a manual check.
+
+## A second buyer model
+
+So far one model played all buyers, and the pages were written with that same model. Do the repaired pages also help with a buyer that had no part in making them?
+
+The rules below were written down before the paid run. Nothing is diagnosed or rewritten again. The 175 finished pages of the [loop on real products](#the-loop-on-real-products) are used as they are, and `deepseek-flash` (thinking at low effort) takes the place of the buyer. The customers, their needs and the order on the shelf stay the same, and so does the buyer's prompt. Only 26 pages were rewritten, so 376 different trips cover all 525 comparisons of a customer with a page.
+
+| Question | Rule |
+|---|---|
+| This buyer minds the gaps: it chooses the original pages more often than the pages with a gap | interval above 0 |
+| This buyer chooses the pages of the agents more often than the pages with a gap | interval above 0 |
+
+- The second rule is the one that counts. The first tells how to read a failure: if this buyer does not mind the gaps, repairing them cannot help.
+- All 175 products count, including the pages that the agents left alone. It is run once, and the prompt is not adapted to the new model.
+- The lift depends on 26 pages. If it is somewhat smaller than with the first buyer, the experiment may not be able to show it.
+- Only the buyer is replaced. Whether the agents that repair the pages would work as well with another model is not tested.
+
+Results: not run yet.
 
 ## Fact check
 

@@ -10,6 +10,7 @@
     "repairs": "node --env-file-if-exists=.env cli/repairs.ts",
     "loop": "node --env-file-if-exists=.env cli/loop.ts",
     "recover": "node --env-file-if-exists=.env cli/recover.ts",
+    "second-buyer": "node --env-file-if-exists=.env cli/second-buyer.ts",
     "exam": "node --env-file-if-exists=.env cli/exam.ts",
     "calibrate": "node cli/calibrate.ts",
     "test": "vitest run",

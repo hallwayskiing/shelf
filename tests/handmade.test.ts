@@ -1,7 +1,6 @@
 import { join } from 'node:path';
 import { describe, expect, test } from 'vitest';
 import { loadScenes } from '../src/adapters/data-files.ts';
-import { FakePredictor } from '../src/adapters/fake/predictor.ts';
 import { renderRepairsReport } from '../src/app/repairs-report.ts';
 import { planRepairs } from '../src/app/repairs.ts';
 import { runTrials } from '../src/app/trials.ts';
@@ -48,7 +47,7 @@ describe('trying out the scenes', () => {
       id: 'b',
       shop: async (s, shelf) => ({ ...NOTHING_SPENT, turns: 1, steps: [], bought: buysRepaired && !shelf.includes(targetOf(s)) ? s.target : null }),
     };
-    const results = await runTrials(trials, { buyer, predictor: new FakePredictor(), journal: { find: () => undefined, save: () => {} }, concurrency: 4 });
+    const results = await runTrials(trials, { buyer, journal: { find: () => undefined, save: () => {} }, concurrency: 4 });
     return renderRepairsReport(scenes, results, { buyer: 'b', simulated: false, planned: trials.length, spentUsd: 0 });
   };
 
